@@ -153,6 +153,11 @@ const en: Content = {
         title: 'Double degree in Mathematics and Software Engineering (PCEO)',
         text: 'University of Oviedo. Currently in 4th year.',
       },
+      {
+        when: '2022',
+        title: 'Winner, Survey and Experiment Incubator (Asturias)',
+        text: 'Regional science fair contest. Won representing IES Nº 5 de Avilés with a project on bias in machine learning algorithms: a case study on image classification across different professions.',
+      },
       { when: '2023', title: 'Winner, DXC AI Hackathon (Avilés)', text: 'One-day AI hackathon at DXC Technology with the University of Oviedo\'s DXC Chair. First place with a model that detects customer complaints among IT incidents.' },
       {
         when: '2023',
@@ -290,6 +295,11 @@ const es: Content = {
         when: '2023 – actualidad',
         title: 'Doble grado en Matemáticas e Ingeniería Informática del Software (PCEO)',
         text: 'Universidad de Oviedo. Actualmente en 4.º curso.',
+      },
+      {
+        when: '2022',
+        title: 'Ganador de la Incubadora de Sondeos y Experimentos (Asturias)',
+        text: 'Concurso regional de ciencia. Ganado representando al IES Nº 5 de Avilés con un proyecto sobre sesgos en algoritmos de machine learning: un caso de estudio sobre clasificación de imágenes de diferentes profesiones.',
       },
       { when: '2023', title: 'Ganador del DXC AI Hackathon (Avilés)', text: 'Hackathon de IA de un día en DXC Technology con la Cátedra DXC de la Universidad de Oviedo. Primer puesto con un modelo que detecta quejas de clientes entre incidencias.' },
       {
