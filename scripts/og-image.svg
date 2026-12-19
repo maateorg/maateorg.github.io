@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#132330"/>
+      <stop offset="100%" stop-color="#090b0f"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <g stroke="#1f2937" stroke-width="1.5" opacity="0.9">
+    <path d="M160 170 520 315M160 460 520 315M520 315 900 170M520 315 900 460M160 170 520 170M520 170 900 460"/>
+  </g>
+  <g fill="#334155">
+    <circle cx="160" cy="170" r="7"/>
+    <circle cx="160" cy="460" r="7"/>
+    <circle cx="520" cy="170" r="7"/>
+    <circle cx="900" cy="170" r="7"/>
+    <circle cx="900" cy="460" r="7"/>
+  </g>
+  <circle cx="520" cy="315" r="9" fill="#22d3ee"/>
+
+  <text x="100" y="430" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800" fill="#f1f5f9">Mateo Rama García</text>
+  <text x="100" y="480" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" fill="#94a3b8">Mathematics &amp; Software Engineering</text>
+  <text x="100" y="518" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" fill="#22d3ee">Data and AI</text>
+
+  <rect x="100" y="100" width="56" height="56" rx="12" fill="#090b0f" stroke="#1f2937"/>
+  <path d="M128 112 128 128M118 143 128 128M138 143 128 128" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="128" cy="112" r="5.5" fill="#e2e8f0"/>
+  <circle cx="118" cy="143" r="5.5" fill="#e2e8f0"/>
+  <circle cx="138" cy="143" r="5.5" fill="#e2e8f0"/>
+  <circle cx="128" cy="128" r="6.5" fill="#22d3ee"/>
+</svg>

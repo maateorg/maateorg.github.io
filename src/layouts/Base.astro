@@ -26,6 +26,13 @@ const alt = new URL(lang === 'en' ? '/es/' : '/', Astro.site);
     <meta property="og:description" content={t.meta.description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL('/og.png', Astro.site)} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={t.meta.title} />
+    <meta name="twitter:description" content={t.meta.description} />
+    <meta name="twitter:image" content={new URL('/og.png', Astro.site)} />
     <script is:inline>
       // Apply the saved theme before first paint to avoid a flash.
       try {
