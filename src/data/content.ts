@@ -168,7 +168,7 @@ const en: Content = {
   },
   contact: {
     title: "Let's talk",
-    text: 'Open to research internships and summer programmes in data and AI.',
+    text: 'Open to job offers in data and AI.',
     location: 'Asturias, Spain',
   },
 };
@@ -278,7 +278,7 @@ const es: Content = {
   },
   contact: {
     title: 'Hablemos',
-    text: 'Abierto a prácticas de investigación y programas de verano en datos e IA.',
+    text: 'Abierto a ofertas de trabajo en datos e IA.',
     location: 'Asturias, España',
   },
 };
