@@ -1,0 +1,20 @@
+---
+import type { Content } from '../data/content';
+import { rich } from '../lib/rich';
+import Section from './Section.astro';
+interface Props { t: Content }
+const { t } = Astro.props;
+---
+
+<Section id="skills" title={t.skills.title}>
+  <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,260px),1fr))] gap-7">
+    {t.skills.groups.map((g) => (
+      <div class="reveal">
+        <h3 class="mb-3 text-xl">{g.title}</h3>
+        <ul class="m-0 list-none p-0">
+          {g.items.map((i) => <li class="border-b border-dashed border-line py-1.5" set:html={rich(i)} />)}
+        </ul>
+      </div>
+    ))}
+  </div>
+</Section>

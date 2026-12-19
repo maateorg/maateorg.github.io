@@ -1,0 +1,51 @@
+---
+import type { Content } from '../data/content';
+import { profile } from '../data/content';
+import { getRepos } from '../lib/github';
+import { rich } from '../lib/rich';
+import Section from './Section.astro';
+interface Props { t: Content }
+const { t } = Astro.props;
+const user = new URL(profile.github).pathname.slice(1);
+const repos = await getRepos(user);
+---
+
+<Section id="projects" title={t.projects.title}>
+  <p class="reveal mb-8 max-w-[68ch]">{t.projects.intro}</p>
+  <div class="grid grid-cols-[repeat(auto-fit,minmax(min(100%,320px),1fr))] gap-5">
+    {t.projects.items.map((p) => (
+      <article class="reveal flex flex-col border border-line bg-card p-6">
+        <h3 class="mb-3 text-xl leading-tight" set:html={rich(p.title)} />
+        {p.paragraphs.map((para) => <p class="mb-3 text-base" set:html={rich(para)} />)}
+        <div class="mt-auto flex flex-wrap gap-1.5 pt-2">
+          {p.tags.map((tag) => <span class="tag">{tag}</span>)}
+        </div>
+        {p.links && (
+          <div class="mt-3 flex gap-4 text-[15px] font-semibold">
+            {p.links.map((l) => <a href={l.href}>{l.label}</a>)}
+          </div>
+        )}
+      </article>
+    ))}
+  </div>
+  {t.projects.note && <p class="reveal mt-4 text-sm text-soft">{t.projects.note}</p>}
+
+  <h3 class="reveal mt-16 mb-2 text-2xl">{t.projects.all.title}</h3>
+  <p class="reveal mb-6 max-w-[68ch] text-soft">{repos.length ? t.projects.all.intro : t.projects.all.empty}</p>
+  {repos.length > 0 && (
+    <ul class="mb-6 grid list-none grid-cols-[repeat(auto-fit,minmax(min(100%,280px),1fr))] gap-px border border-line bg-line p-0">
+      {repos.map((r) => (
+        <li class="reveal flex flex-col bg-bg p-5">
+          <a href={r.url} class="font-extrabold no-underline hover:underline">{r.name}</a>
+          {r.description && <p class="mt-1 mb-3 text-[15px] text-soft">{r.description}</p>}
+          <div class="mt-auto flex flex-wrap items-center gap-3 text-[13px] text-soft">
+            {r.language && <span>{r.language}</span>}
+            {r.stars > 0 && <span>★ {r.stars}</span>}
+            {r.homepage && <a href={r.homepage}>{t.projects.all.site}</a>}
+          </div>
+        </li>
+      ))}
+    </ul>
+  )}
+  <a class="btn reveal" href={profile.github}>{t.projects.all.github}</a>
+</Section>

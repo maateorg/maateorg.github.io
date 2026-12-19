@@ -1,0 +1,25 @@
+---
+import type { Content } from '../data/content';
+import { profile } from '../data/content';
+import Section from './Section.astro';
+interface Props { t: Content }
+const { t } = Astro.props;
+---
+
+<Section id="about" title={t.about.title}>
+  <p class="reveal mb-4 max-w-[68ch] text-[19px]">{t.about.lead}</p>
+  <p class="reveal max-w-[68ch]">{t.about.body}</p>
+  <div class="reveal my-8 grid max-w-[720px] grid-cols-3 gap-3 border-y border-line py-5">
+    {t.about.facts.map((f) => (
+      <div>
+        <strong class="block text-[40px] leading-none font-extrabold">{f.value}</strong>
+        <span class="text-sm text-soft">{f.label}</span>
+      </div>
+    ))}
+  </div>
+  <div class="reveal flex flex-wrap gap-2.5">
+    <a class="btn btn-main" href="#projects">{t.about.cta.projects}</a>
+    <a class="btn" href={profile.cv}>{t.about.cta.cv}</a>
+    <a class="btn" href={profile.github}>GitHub</a>
+  </div>
+</Section>

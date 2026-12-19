@@ -1,0 +1,120 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/overpass';
+
+/* Dark is the default theme; [data-theme=light] switches every token. */
+@custom-variant light (&:where([data-theme=light], [data-theme=light] *));
+
+:root {
+  color-scheme: dark;
+  --c-bg: #0f1115;
+  --c-ink: #e9ecef;
+  --c-soft: #9aa3ae;
+  --c-accent: #22d3ee;
+  --c-line: #23272f;
+  --c-card: #151920;
+  /* hero + neural network */
+  --c-deep: #090b0f;
+  --c-hero-ink: #f1f5f9;
+  --c-hero-soft: #94a3b8;
+  --c-node: #cbd5e1;
+  --c-edge-pos: #475569;
+  --c-edge-neg: #155e75;
+  --c-pulse: #22d3ee;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --c-bg: #ffffff;
+  --c-ink: #111318;
+  --c-soft: #525a66;
+  --c-accent: #0e7490;
+  --c-line: #e5e7eb;
+  --c-card: #f8fafc;
+  --c-deep: #f4f5f7;
+  --c-hero-ink: #111318;
+  --c-hero-soft: #525a66;
+  --c-node: #334155;
+  --c-edge-pos: #94a3b8;
+  --c-edge-neg: #67c7dd;
+  --c-pulse: #0891b2;
+}
+
+@theme inline {
+  --font-sans: 'Overpass Variable', system-ui, sans-serif;
+  --color-bg: var(--c-bg);
+  --color-ink: var(--c-ink);
+  --color-soft: var(--c-soft);
+  --color-accent: var(--c-accent);
+  --color-line: var(--c-line);
+  --color-card: var(--c-card);
+  --color-deep: var(--c-deep);
+  --color-hero-ink: var(--c-hero-ink);
+  --color-hero-soft: var(--c-hero-soft);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+  }
+  body {
+    @apply bg-bg text-ink font-sans text-[17px] leading-relaxed antialiased;
+    overflow-x: clip;
+  }
+  a {
+    @apply text-accent;
+  }
+  :focus-visible {
+    outline: 3px solid var(--c-accent);
+    outline-offset: 3px;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-extrabold leading-[1.05];
+  }
+}
+
+@layer components {
+  .todo {
+    background: color-mix(in srgb, var(--c-accent) 16%, transparent);
+    border-bottom: 2px dashed var(--c-accent);
+    color: inherit;
+    padding: 0 3px;
+  }
+  .btn {
+    @apply inline-flex min-h-11 items-center border-2 border-ink px-5 font-extrabold text-ink no-underline transition-colors hover:border-accent hover:text-accent;
+  }
+  .btn-main {
+    @apply border-accent bg-accent text-bg hover:text-bg hover:brightness-110;
+  }
+  .tag {
+    @apply border border-line px-2 py-0.5 text-[13px] text-soft;
+  }
+  .section-title {
+    @apply mb-8 text-[clamp(30px,4vw,40px)];
+  }
+  /* Reveal on scroll */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+      opacity 0.7s ease,
+      transform 0.7s ease;
+  }
+  .reveal.in {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

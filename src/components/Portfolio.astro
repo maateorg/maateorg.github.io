@@ -1,0 +1,40 @@
+---
+import type { Lang } from '../data/content';
+import { content } from '../data/content';
+import Base from '../layouts/Base.astro';
+import Nav from './Nav.astro';
+import Hero from './Hero.astro';
+import About from './About.astro';
+import Timeline from './Timeline.astro';
+import Projects from './Projects.astro';
+import Skills from './Skills.astro';
+import Footer from './Footer.astro';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = content[lang];
+---
+
+<Base lang={lang}>
+  <Nav t={t} lang={lang} />
+  <Hero t={t} />
+  <main>
+    <About t={t} />
+    <Timeline id="experience" title={t.experience.title} items={t.experience.items} />
+    <Projects t={t} />
+    <Timeline id="education" title={t.education.title} items={t.education.items} />
+    <Skills t={t} />
+  </main>
+  <Footer t={t} />
+</Base>
+
+<script>
+  import { startNeuralNet } from '../scripts/neural-net';
+  import { initTheme, initScroll, initReveal } from '../scripts/ui';
+
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const theme = $<HTMLButtonElement>('theme');
+  initTheme(theme, { light: theme.dataset.light!, dark: theme.dataset.dark! });
+  startNeuralNet($<HTMLCanvasElement>('net'));
+  initScroll($('nav'), $('hero'), $('intro'), $('net'));
+  initReveal();
+</script>
