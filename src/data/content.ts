@@ -161,7 +161,7 @@ const en: Content = {
   skills: {
     title: 'Skills',
     groups: [
-      { title: 'Data & AI', items: ['Python', 'PostgreSQL · SQL', 'pandas', 'R (coursework)', 'Power BI (basics)', 'scikit-learn (self-taught)', 'PyTorch'] },
+      { title: 'Data & AI', items: ['Python', 'PostgreSQL · SQL', 'pandas', 'R (coursework)', 'Power BI (basics)', 'scikit-learn', 'PyTorch'] },
       { title: 'Mathematics', items: ['Statistics and probability', 'Linear algebra', 'Numerical methods', 'Optimisation'] },
       { title: 'Software', items: ['Java · Spring Boot', 'Dart', 'C · C++ (coursework)', 'Git and code review', 'Testing · JUnit · Mockito', 'Scrum', 'Docker'] },
     ],
@@ -271,7 +271,7 @@ const es: Content = {
   skills: {
     title: 'Habilidades',
     groups: [
-      { title: 'Datos e IA', items: ['Python', 'PostgreSQL · SQL', 'pandas', 'R (en la carrera)', 'Power BI (nociones)', 'scikit-learn (autodidacta)', 'PyTorch'] },
+      { title: 'Datos e IA', items: ['Python', 'PostgreSQL · SQL', 'pandas', 'R (en la carrera)', 'Power BI (nociones)', 'scikit-learn', 'PyTorch'] },
       { title: 'Matemáticas', items: ['Estadística y probabilidad', 'Álgebra lineal', 'Métodos numéricos', 'Optimización'] },
       { title: 'Software', items: ['Java · Spring Boot', 'Dart', 'C · C++ (en la carrera)', 'Git y revisión de código', 'Pruebas · JUnit · Mockito', 'Scrum', 'Docker'] },
     ],
