@@ -1,10 +1,8 @@
 name: Deploy to GitHub Pages
 
 on:
-  # Manual only for now: the site is not public yet.
-  # When you want every push to main to publish, uncomment the two lines below.
-  # push:
-  #   branches: [main]
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
