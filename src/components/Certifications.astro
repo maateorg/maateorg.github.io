@@ -1,0 +1,35 @@
+---
+import type { Content } from '../data/content';
+import { profile } from '../data/content';
+import { rich } from '../lib/rich';
+import Section from './Section.astro';
+interface Props { t: Content }
+const { t } = Astro.props;
+---
+
+<Section id="certifications" title={t.certifications.title}>
+  <div class="grid grid-cols-1 gap-8 md:grid-cols-[1fr_170px] md:items-start">
+    <ul class="m-0 list-none p-0">
+      {t.certifications.items.map((c) => (
+        <li class="reveal border-b border-dashed border-line py-3 first-of-type:border-t first-of-type:border-line">
+          {c.when && <div class="text-[15px] font-semibold text-soft">{c.when}</div>}
+          {c.href ? (
+            <a href={c.href} target="_blank" rel="noopener" class="text-xl leading-tight no-underline hover:underline">{c.title}</a>
+          ) : (
+            <h3 class="m-0 text-xl leading-tight">{c.title}</h3>
+          )}
+          <p class="m-0 text-soft" set:html={rich(c.issuer)} />
+        </li>
+      ))}
+    </ul>
+    <div
+      class="reveal"
+      data-iframe-width="150"
+      data-iframe-height="270"
+      data-share-badge-id={profile.credlyBadgeId}
+      data-share-badge-host="https://www.credly.com"
+    ></div>
+  </div>
+</Section>
+
+<script async src="//cdn.credly.com/assets/utilities/embed.js"></script>

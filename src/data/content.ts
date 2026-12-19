@@ -30,9 +30,16 @@ export interface SkillGroup {
   items: string[];
 }
 
+export interface Certification {
+  when: string;
+  title: string;
+  issuer: string;
+  href?: string;
+}
+
 export interface Content {
   meta: { title: string; description: string };
-  nav: { about: string; experience: string; projects: string; education: string; skills: string; contact: string };
+  nav: { about: string; experience: string; projects: string; education: string; skills: string; certifications: string; contact: string };
   ui: { switchLang: string; light: string; dark: string; scroll: string };
   hero: { name: string; tagline: string };
   about: {
@@ -52,6 +59,7 @@ export interface Content {
   };
   education: { title: string; items: TimelineItem[] };
   skills: { title: string; groups: SkillGroup[] };
+  certifications: { title: string; items: Certification[] };
   contact: { title: string; text: string; location: string };
 }
 
@@ -61,6 +69,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/mateo-rama-garc%C3%ADa/',
   email: 'mateoramagarcia@gmail.com',
   cv: '/cv.pdf',
+  credlyBadgeId: 'a918d2bc-ff2f-4f7f-8823-1f6b9206b278',
 };
 
 const en: Content = {
@@ -69,7 +78,7 @@ const en: Content = {
     description:
       'Mateo Rama García, Mathematics & Software Engineering student at the University of Oviedo working on data analysis and AI.',
   },
-  nav: { about: 'About', experience: 'Experience', projects: 'Projects', education: 'Education', skills: 'Skills', contact: 'Contact' },
+  nav: { about: 'About', experience: 'Experience', projects: 'Projects', education: 'Education', skills: 'Skills', certifications: 'Certifications', contact: 'Contact' },
   ui: { switchLang: 'Ver en español', light: 'Light', dark: 'Dark', scroll: 'Scroll' },
   hero: { name: 'Mateo Rama García', tagline: 'Mathematics & Software Engineering\u00a0\u00a0·\u00a0\u00a0Data and AI' },
   about: {
@@ -166,6 +175,23 @@ const en: Content = {
       { title: 'Software', items: ['Java · Spring Boot', 'Dart', 'C · C++', 'Git and code review', 'Testing · JUnit · Mockito', 'Scrum', 'Docker'] },
     ],
   },
+  certifications: {
+    title: 'Certifications',
+    items: [
+      {
+        when: '',
+        title: 'Microsoft Certified: Azure Data Fundamentals',
+        issuer: 'Microsoft · verified on Credly',
+        href: 'https://www.credly.com/badges/a918d2bc-ff2f-4f7f-8823-1f6b9206b278',
+      },
+      {
+        when: 'Apr 2025',
+        title: 'Data Engineering Fundamentals',
+        issuer: 'Platzi',
+        href: 'https://platzi.com/p/mateorama05/curso/5514-course/diploma/detalle/',
+      },
+    ],
+  },
   contact: {
     title: "Let's talk",
     text: 'Open to job offers in data and AI.',
@@ -179,7 +205,7 @@ const es: Content = {
     description:
       'Mateo Rama García, estudiante de Matemáticas e Ingeniería Informática del Software en la Universidad de Oviedo, trabaja en análisis de datos e IA.',
   },
-  nav: { about: 'Sobre mí', experience: 'Experiencia', projects: 'Proyectos', education: 'Formación', skills: 'Habilidades', contact: 'Contacto' },
+  nav: { about: 'Sobre mí', experience: 'Experiencia', projects: 'Proyectos', education: 'Formación', skills: 'Habilidades', certifications: 'Certificaciones', contact: 'Contacto' },
   ui: { switchLang: 'View in English', light: 'Claro', dark: 'Oscuro', scroll: 'Desliza' },
   hero: { name: 'Mateo Rama García', tagline: 'Matemáticas e Ingeniería del Software\u00a0\u00a0·\u00a0\u00a0Datos e IA' },
   about: {
@@ -274,6 +300,23 @@ const es: Content = {
       { title: 'Datos e IA', items: ['Python', 'PostgreSQL · SQL', 'pandas', 'R', 'Power BI', 'scikit-learn', 'PyTorch'] },
       { title: 'Matemáticas', items: ['Estadística y probabilidad', 'Álgebra lineal', 'Métodos numéricos', 'Optimización'] },
       { title: 'Software', items: ['Java · Spring Boot', 'Dart', 'C · C++', 'Git y revisión de código', 'Pruebas · JUnit · Mockito', 'Scrum', 'Docker'] },
+    ],
+  },
+  certifications: {
+    title: 'Certificaciones',
+    items: [
+      {
+        when: '',
+        title: 'Microsoft Certified: Azure Data Fundamentals',
+        issuer: 'Microsoft · verificado en Credly',
+        href: 'https://www.credly.com/badges/a918d2bc-ff2f-4f7f-8823-1f6b9206b278',
+      },
+      {
+        when: 'Abr. 2025',
+        title: 'Fundamentos de Ingeniería de Datos',
+        issuer: 'Platzi',
+        href: 'https://platzi.com/p/mateorama05/curso/5514-course/diploma/detalle/',
+      },
     ],
   },
   contact: {

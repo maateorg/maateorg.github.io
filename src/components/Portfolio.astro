@@ -8,6 +8,7 @@ import About from './About.astro';
 import Timeline from './Timeline.astro';
 import Projects from './Projects.astro';
 import Skills from './Skills.astro';
+import Certifications from './Certifications.astro';
 import Footer from './Footer.astro';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -23,6 +24,7 @@ const t = content[lang];
     <Projects t={t} />
     <Timeline id="education" title={t.education.title} items={t.education.items} />
     <Skills t={t} />
+    <Certifications t={t} />
   </main>
   <Footer t={t} />
 </Base>
