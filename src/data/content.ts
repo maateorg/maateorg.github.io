@@ -69,7 +69,6 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/mateo-rama-garc%C3%ADa/',
   email: 'mateoramagarcia@gmail.com',
   cv: '/cv.pdf',
-  credlyBadgeId: 'a918d2bc-ff2f-4f7f-8823-1f6b9206b278',
 };
 
 const en: Content = {
@@ -189,6 +188,12 @@ const en: Content = {
         title: 'Data Engineering Fundamentals',
         issuer: 'Platzi',
         href: 'https://platzi.com/p/mateorama05/curso/5514-course/diploma/detalle/',
+      },
+      {
+        when: 'Apr 2025',
+        title: 'Data Visualization for BI',
+        issuer: 'Platzi',
+        href: 'https://platzi.com/p/mateorama05/curso/11124-course/diploma/detalle/',
       },
     ],
   },
@@ -316,6 +321,12 @@ const es: Content = {
         title: 'Fundamentos de Ingeniería de Datos',
         issuer: 'Platzi',
         href: 'https://platzi.com/p/mateorama05/curso/5514-course/diploma/detalle/',
+      },
+      {
+        when: 'Abr. 2025',
+        title: 'Visualización de Datos para BI',
+        issuer: 'Platzi',
+        href: 'https://platzi.com/p/mateorama05/curso/11124-course/diploma/detalle/',
       },
     ],
   },
