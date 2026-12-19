@@ -83,7 +83,7 @@ const en: Content = {
   about: {
     title: 'Mathematics first, then code that ships',
     lead: 'I study the PCEO double degree (Mathematics + Software Engineering), which gives me the rigour to understand why a model works and the engineering to put it into production.',
-    body: 'Since January 2026 I have worked part-time alongside my studies, starting as an intern and then hired on a permanent contract, building AI solutions. I want to apply these skills to large-scale scientific data, which is why physics experiments like the ones at CERN interest me so much.',
+    body: 'Since January 2026 I have worked part-time alongside my studies, starting as an intern and then hired on a permanent contract, building AI solutions. I want to apply these skills to large-scale scientific data, wherever the problem calls for it.',
     facts: [
       { value: '2', label: 'Degrees in parallel: Mathematics and Software Engineering' },
       { value: 'C1', label: 'Cambridge English' },
@@ -216,7 +216,7 @@ const es: Content = {
   about: {
     title: 'Primero las matemáticas, después código que funciona',
     lead: 'Estudio el doble grado PCEO (Matemáticas + Ingeniería Informática del Software), que me da el rigor para entender por qué funciona un modelo y la ingeniería para llevarlo a producción.',
-    body: 'Desde enero de 2026 trabajo a media jornada mientras estudio, primero en prácticas y después con contrato indefinido, desarrollando soluciones de IA. Quiero aplicar lo que sé a datos científicos a gran escala, y por eso me interesan tanto experimentos de física como los del CERN.',
+    body: 'Desde enero de 2026 trabajo a media jornada mientras estudio, primero en prácticas y después con contrato indefinido, desarrollando soluciones de IA. Quiero aplicar lo que sé a datos científicos a gran escala, allá donde el problema lo requiera.',
     facts: [
       { value: '2', label: 'Grados en paralelo: Matemáticas e Ingeniería del Software' },
       { value: 'C1', label: 'Cambridge English' },
