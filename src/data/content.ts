@@ -81,7 +81,7 @@ const en: Content = {
   ui: { switchLang: 'Ver en español', light: 'Light', dark: 'Dark', scroll: 'Scroll' },
   hero: { name: 'Mateo Rama García', tagline: 'Mathematics & Software Engineering\u00a0\u00a0·\u00a0\u00a0Data and AI' },
   about: {
-    title: 'Mathematics first, then code that ships',
+    title: 'A bit about me',
     lead: 'I study the PCEO double degree (Mathematics + Software Engineering), which gives me the rigour to understand why a model works and the engineering to put it into production.',
     body: "Since January 2026 I've worked part-time alongside my degree, building AI solutions — I started as an intern and was later hired on a permanent contract. Longer term I'd like to point these skills at large-scale scientific data: physics, genomics, climate, that kind of scale.",
     facts: [
@@ -224,7 +224,7 @@ const es: Content = {
   ui: { switchLang: 'View in English', light: 'Claro', dark: 'Oscuro', scroll: 'Desliza' },
   hero: { name: 'Mateo Rama García', tagline: 'Matemáticas e Ingeniería del Software\u00a0\u00a0·\u00a0\u00a0Datos e IA' },
   about: {
-    title: 'Primero las matemáticas, después código que funciona',
+    title: 'Un poco sobre mí',
     lead: 'Estudio el doble grado PCEO (Matemáticas + Ingeniería Informática del Software), que me da el rigor para entender por qué funciona un modelo y la ingeniería para llevarlo a producción.',
     body: 'Desde enero de 2026 trabajo a media jornada mientras estudio, desarrollando soluciones de IA: empecé en prácticas y después me hicieron contrato indefinido. A más largo plazo me gustaría aplicar esto a datos científicos a gran escala: física, genómica, clima, esa escala.',
     facts: [
