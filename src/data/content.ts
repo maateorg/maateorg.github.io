@@ -68,7 +68,7 @@ export const profile = {
   github: 'https://github.com/maateorg',
   linkedin: 'https://www.linkedin.com/in/mateo-rama-garc%C3%ADa/',
   email: 'mateoramagarcia@gmail.com',
-  cv: '/cv.pdf',
+  cv: { en: '/cv.pdf', es: '/cv-es.pdf' },
 };
 
 const en: Content = {
@@ -83,7 +83,7 @@ const en: Content = {
   about: {
     title: 'Mathematics first, then code that ships',
     lead: 'I study the PCEO double degree (Mathematics + Software Engineering), which gives me the rigour to understand why a model works and the engineering to put it into production.',
-    body: 'Since January 2026 I have worked part-time alongside my studies, starting as an intern and then hired on a permanent contract, building AI solutions. I want to apply these skills to large-scale scientific data.',
+    body: "Since January 2026 I've worked part-time alongside my degree, building AI solutions — I started as an intern and was later hired on a permanent contract. Longer term I'd like to point these skills at large-scale scientific data: physics, genomics, climate, that kind of scale.",
     facts: [
       { value: '2', label: 'Degrees in parallel: Mathematics and Software Engineering' },
       { value: 'C1', label: 'Cambridge English' },
@@ -97,14 +97,14 @@ const en: Content = {
       {
         when: 'Jan 2026 – present',
         title: 'Software Developer, AI & backend · AcuPet Health S.L.',
-        text: 'I build AI-based solutions and work on the backend services that support them, and I also manage the virtual machine that hosts them. Part-time alongside my degree: I joined as an intern and was offered a permanent contract.',
+        text: "I build the AI features behind the company's products and the backend services that keep them running, and I look after the virtual machine everything lives on.",
         tags: ['Python', 'PostgreSQL', 'Dart', 'Virtual machines'],
       },
     ],
   },
   projects: {
     title: 'Selected projects',
-    intro: 'Each project explains the problem, the method and the result.',
+    intro: "For each one: the problem, what I did about it, and how it turned out.",
     items: [
       {
         title: 'DXC AI Hackathon 2023 · 1st place',
@@ -130,7 +130,7 @@ const en: Content = {
         title: 'Hackathon TalentUO 2025 · Agrolinera challenge',
         paragraphs: [
           'Two-day hackathon at the University of Oviedo (9–10 October 2025) where multidisciplinary student teams worked on real innovation challenges set by companies, linked to the Sustainable Development Goals.',
-          "Our team took on Agrolinera's challenge: designing a digital twin to manage livestock slurry, turning a key environmental problem of farming into something that can be monitored and planned.",
+          "Our team took on Agrolinera's challenge: a digital twin for managing livestock slurry, turning a real headache for farmers into something you can actually monitor and plan around.",
         ],
         tags: ['Digital twin', 'Sustainability', 'Agritech', 'Teamwork'],
         links: [{ label: 'About the event', href: 'https://www.unioviedo.es/talentuo/mapaemprendimiento/hackathon-talentuo-2025/' }],
@@ -140,7 +140,7 @@ const en: Content = {
     all: {
       title: 'All projects',
       intro: 'Every public repository on my GitHub, updated automatically each time the site is built.',
-      empty: 'New repositories are on their way. Meanwhile, follow my work on GitHub.',
+      empty: "Nothing else public yet — in the meantime, here's my GitHub.",
       github: 'View GitHub profile',
       site: 'Live',
     },
@@ -156,7 +156,7 @@ const en: Content = {
       {
         when: '2022',
         title: 'Winner, Survey and Experiment Incubator (Asturias)',
-        text: 'Regional science fair contest. Won representing IES Nº 5 de Avilés with a project on bias in machine learning algorithms: a case study on image classification across different professions.',
+        text: 'A regional school science-fair contest. I represented IES Nº 5 de Avilés with a project on bias in machine-learning image classification, using different professions as the case study.',
       },
       { when: '2023', title: 'Winner, DXC AI Hackathon (Avilés)', text: 'One-day AI hackathon at DXC Technology with the University of Oviedo\'s DXC Chair. First place with a model that detects customer complaints among IT incidents.' },
       {
@@ -226,7 +226,7 @@ const es: Content = {
   about: {
     title: 'Primero las matemáticas, después código que funciona',
     lead: 'Estudio el doble grado PCEO (Matemáticas + Ingeniería Informática del Software), que me da el rigor para entender por qué funciona un modelo y la ingeniería para llevarlo a producción.',
-    body: 'Desde enero de 2026 trabajo a media jornada mientras estudio, primero en prácticas y después con contrato indefinido, desarrollando soluciones de IA. Quiero aplicar lo que sé a datos científicos a gran escala.',
+    body: 'Desde enero de 2026 trabajo a media jornada mientras estudio, desarrollando soluciones de IA: empecé en prácticas y después me hicieron contrato indefinido. A más largo plazo me gustaría aplicar esto a datos científicos a gran escala: física, genómica, clima, esa escala.',
     facts: [
       { value: '2', label: 'Grados en paralelo: Matemáticas e Ingeniería del Software' },
       { value: 'C1', label: 'Cambridge English' },
@@ -240,14 +240,14 @@ const es: Content = {
       {
         when: 'Ene 2026 – actualidad',
         title: 'Desarrollador de software, IA y backend · AcuPet Health S.L.',
-        text: 'Desarrollo soluciones basadas en IA y los servicios de backend que las sostienen, y además gestiono la máquina virtual en la que se ejecutan. A media jornada junto a la carrera: entré en prácticas y me ofrecieron un contrato indefinido.',
+        text: 'Desarrollo las funciones de IA de los productos de la empresa y los servicios de backend que las sostienen, y me encargo de la máquina virtual donde vive todo.',
         tags: ['Python', 'PostgreSQL', 'Dart', 'Máquinas virtuales'],
       },
     ],
   },
   projects: {
     title: 'Proyectos destacados',
-    intro: 'Cada proyecto explica el problema, el método y el resultado.',
+    intro: 'En cada uno cuento el problema, qué hice y cómo salió.',
     items: [
       {
         title: 'DXC AI Hackathon 2023 · 1.er puesto',
@@ -273,7 +273,7 @@ const es: Content = {
         title: 'Hackathon TalentUO 2025 · Reto Agrolinera',
         paragraphs: [
           'Hackathon de dos días en la Universidad de Oviedo (9 y 10 de octubre de 2025) en el que equipos multidisciplinares de estudiantes trabajaron en retos reales de innovación propuestos por empresas y ligados a los Objetivos de Desarrollo Sostenible.',
-          'Nuestro equipo abordó el reto de Agrolinera: diseñar un gemelo digital para la gestión de purines, convirtiendo un problema ambiental clave de la ganadería en algo que se puede monitorizar y planificar.',
+          'Nuestro equipo abordó el reto de Agrolinera: un gemelo digital para la gestión de purines, para convertir un problema real de las ganaderías en algo que se puede monitorizar y planificar.',
         ],
         tags: ['Gemelo digital', 'Sostenibilidad', 'Agritech', 'Trabajo en equipo'],
         links: [{ label: 'Sobre el evento', href: 'https://www.unioviedo.es/talentuo/mapaemprendimiento/hackathon-talentuo-2025/' }],
@@ -283,7 +283,7 @@ const es: Content = {
     all: {
       title: 'Todos los proyectos',
       intro: 'Todos los repositorios públicos de mi GitHub, actualizados automáticamente cada vez que se genera la web.',
-      empty: 'Pronto habrá nuevos repositorios. Mientras tanto, puedes seguir mi trabajo en GitHub.',
+      empty: 'Aún no tengo más repos públicos. Mientras tanto, aquí está mi GitHub.',
       github: 'Ver perfil de GitHub',
       site: 'Web',
     },
@@ -299,7 +299,7 @@ const es: Content = {
       {
         when: '2022',
         title: 'Ganador de la Incubadora de Sondeos y Experimentos (Asturias)',
-        text: 'Concurso regional de ciencia. Ganado representando al IES Nº 5 de Avilés con un proyecto sobre sesgos en algoritmos de machine learning: un caso de estudio sobre clasificación de imágenes de diferentes profesiones.',
+        text: 'Concurso regional de ciencia para estudiantes de secundaria. Representé al IES Nº 5 de Avilés con un proyecto sobre sesgos en la clasificación de imágenes por machine learning, usando distintas profesiones como caso de estudio.',
       },
       { when: '2023', title: 'Ganador del DXC AI Hackathon (Avilés)', text: 'Hackathon de IA de un día en DXC Technology con la Cátedra DXC de la Universidad de Oviedo. Primer puesto con un modelo que detecta quejas de clientes entre incidencias.' },
       {

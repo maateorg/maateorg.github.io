@@ -1,9 +1,9 @@
 ---
-import type { Content } from '../data/content';
+import type { Content, Lang } from '../data/content';
 import { profile } from '../data/content';
 import Section from './Section.astro';
-interface Props { t: Content }
-const { t } = Astro.props;
+interface Props { t: Content; lang: Lang }
+const { t, lang } = Astro.props;
 ---
 
 <Section id="about" title={t.about.title}>
@@ -19,7 +19,7 @@ const { t } = Astro.props;
   </div>
   <div class="reveal flex flex-wrap gap-2.5">
     <a class="btn btn-main" href="#projects">{t.about.cta.projects}</a>
-    <a class="btn" href={profile.cv}>{t.about.cta.cv}</a>
+    <a class="btn" href={profile.cv[lang]}>{t.about.cta.cv}</a>
     <a class="btn" href={profile.github}>GitHub</a>
   </div>
 </Section>
