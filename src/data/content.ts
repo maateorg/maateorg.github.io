@@ -82,7 +82,7 @@ const en: Content = {
   hero: { name: 'Mateo Rama García', tagline: 'Mathematics & Software Engineering\u00a0\u00a0·\u00a0\u00a0Data and AI' },
   about: {
     title: 'A bit about me',
-    lead: 'I study the PCEO double degree (Mathematics + Software Engineering), which gives me the rigour to understand why a model works and the engineering to put it into production.',
+    lead: 'I study the PCEO double degree (Mathematics + Software Engineering), which gives me the rigour to understand why a model works and the engineering to put it to work.',
     body: "Since January 2026 I've worked part-time alongside my degree, building AI solutions — I started as an intern and was later hired on a permanent contract. Longer term I'd like to point these skills at large-scale scientific data: physics, genomics, climate, that kind of scale.",
     facts: [
       { value: '2', label: 'Degrees in parallel: Mathematics and Software Engineering' },
@@ -97,7 +97,7 @@ const en: Content = {
       {
         when: 'Jan 2026 – present',
         title: 'Software Developer, AI & backend · AcuPet Health S.L.',
-        text: "I build the AI features behind the company's products and the backend services that keep them running, and I look after the virtual machine everything lives on.",
+        text: "I develop AI models for the company's products and the backend services around them, and I manage one of our virtual machines — we also run on other contracted services.",
         tags: ['Python', 'PostgreSQL', 'Dart', 'Virtual machines'],
       },
     ],
@@ -225,7 +225,7 @@ const es: Content = {
   hero: { name: 'Mateo Rama García', tagline: 'Matemáticas e Ingeniería del Software\u00a0\u00a0·\u00a0\u00a0Datos e IA' },
   about: {
     title: 'Un poco sobre mí',
-    lead: 'Estudio el doble grado PCEO (Matemáticas + Ingeniería Informática del Software), que me da el rigor para entender por qué funciona un modelo y la ingeniería para llevarlo a producción.',
+    lead: 'Estudio el doble grado PCEO (Matemáticas + Ingeniería Informática del Software), que me da el rigor para entender por qué funciona un modelo y la ingeniería para ponerlo a funcionar.',
     body: 'Desde enero de 2026 trabajo a media jornada mientras estudio, desarrollando soluciones de IA: empecé en prácticas y después me hicieron contrato indefinido. A más largo plazo me gustaría aplicar esto a datos científicos a gran escala: física, genómica, clima, esa escala.',
     facts: [
       { value: '2', label: 'Grados en paralelo: Matemáticas e Ingeniería del Software' },
@@ -240,7 +240,7 @@ const es: Content = {
       {
         when: 'Ene 2026 – actualidad',
         title: 'Desarrollador de software, IA y backend · AcuPet Health S.L.',
-        text: 'Desarrollo las funciones de IA de los productos de la empresa y los servicios de backend que las sostienen, y me encargo de la máquina virtual donde vive todo.',
+        text: 'Desarrollo modelos de IA para los productos de la empresa y los servicios de backend alrededor de ellos, y gestiono una de nuestras máquinas virtuales — también usamos otros servicios contratados.',
         tags: ['Python', 'PostgreSQL', 'Dart', 'Máquinas virtuales'],
       },
     ],
