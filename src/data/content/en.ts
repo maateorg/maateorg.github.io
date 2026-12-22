@@ -12,7 +12,7 @@ export const en: Content = {
   about: {
     title: 'A bit about me',
     lead: "I'm studying the double degree in Mathematics and Software Engineering (PCEO). I like having both sides: understanding the maths behind a model and actually being able to build it.",
-    body: "Since January 2026 I've been working part-time alongside my degree — I started as an intern at a company that builds AI solutions, and a few months in they offered me a permanent contract. Down the line I'd like to end up working with large-scale scientific data, physics or genomics, that kind of thing.",
+    body: "Since January 2026 I've been working part-time alongside my degree — I started as an intern at a company that builds AI solutions, and a few months in they offered me a permanent contract. Down the line I'd like to end up working with large-scale scientific data.",
     facts: [
       { value: '2', label: 'Degrees in parallel: Mathematics and Software Engineering' },
       { value: 'C1', label: 'Cambridge English' },
