@@ -107,7 +107,7 @@ const en: Content = {
     intro: "For each one: the problem, what I did about it, and how it turned out.",
     items: [
       {
-        title: 'DXC AI Hackathon 2023 · 1st place',
+        title: 'DXC AI Hackathon 2023\u00a0\u00a0·\u00a0\u00a01st place',
         paragraphs: [
           "One-day AI hackathon at DXC Technology's offices in Avilés, run with the University of Oviedo's DXC Chair on 7 October 2023. The challenge: turn an AI idea into a working solution for DXC's Modern Workplace services.",
           'Our winning solution: a model that detects customer complaints hidden among IT incidents and service requests, identifying them with a probability above 99.5%.',
@@ -116,7 +116,7 @@ const en: Content = {
         links: [{ label: 'About the event', href: 'https://catedradxc.org/dxc-ai-hackathon-2023-%F0%9F%9A%80' }],
       },
       {
-        title: 'Novex · Scrum in practice',
+        title: 'Novex\u00a0\u00a0·\u00a0\u00a0Scrum in practice',
         paragraphs: [
           'The goal of this course, Introduction to the Software Process, was the process itself: delivering software as a real Scrum team.',
           'Four people, three sprints. Each sprint had planning, a prioritised backlog of user stories organised with story mapping, a review with a working increment and a retrospective. Every user story had its own branch and reached the main line only through a pull request reviewed by the team, with CI running the full test suite on each push.',
@@ -127,7 +127,7 @@ const en: Content = {
         links: [{ label: 'Team repository', href: 'https://github.com/fersuarezz/Novex' }],
       },
       {
-        title: 'Hackathon TalentUO 2025 · Agrolinera challenge',
+        title: 'Hackathon TalentUO 2025\u00a0\u00a0·\u00a0\u00a0Agrolinera challenge',
         paragraphs: [
           'Two-day hackathon at the University of Oviedo (9–10 October 2025) where multidisciplinary student teams worked on real innovation challenges set by companies, linked to the Sustainable Development Goals.',
           "Our team took on Agrolinera's challenge: a digital twin for managing livestock slurry, turning a real headache for farmers into something you can actually monitor and plan around.",
@@ -256,7 +256,7 @@ const es: Content = {
     intro: 'En cada uno cuento el problema, qué hice y cómo salió.',
     items: [
       {
-        title: 'DXC AI Hackathon 2023 · 1.er puesto',
+        title: 'DXC AI Hackathon 2023\u00a0\u00a0·\u00a0\u00a01.er puesto',
         paragraphs: [
           'Hackathon de IA de un día en las oficinas de DXC Technology en Avilés, organizado con la Cátedra DXC de la Universidad de Oviedo el 7 de octubre de 2023. El reto: convertir una idea de IA en una solución para los servicios de Modern Workplace de DXC.',
           'Nuestra solución ganadora: un modelo que detecta las quejas de clientes ocultas entre incidencias y peticiones de servicio, con una probabilidad de acierto superior al 99,5 %.',
@@ -265,7 +265,7 @@ const es: Content = {
         links: [{ label: 'Sobre el evento', href: 'https://catedradxc.org/dxc-ai-hackathon-2023-%F0%9F%9A%80' }],
       },
       {
-        title: 'Novex · Scrum en la práctica',
+        title: 'Novex\u00a0\u00a0·\u00a0\u00a0Scrum en la práctica',
         paragraphs: [
           'El objetivo de esta asignatura, Introducción al Proceso del Software, era el propio proceso: entregar software como un equipo Scrum real.',
           'Cuatro personas, tres sprints. Cada sprint tuvo su planificación, un backlog priorizado de historias de usuario organizado con story mapping, una revisión con un incremento funcionando y una retrospectiva. Cada historia de usuario tenía su propia rama y solo llegaba a la rama principal mediante una pull request revisada por el equipo, con integración continua ejecutando todas las pruebas en cada push.',
@@ -276,7 +276,7 @@ const es: Content = {
         links: [{ label: 'Repositorio del equipo', href: 'https://github.com/fersuarezz/Novex' }],
       },
       {
-        title: 'Hackathon TalentUO 2025 · Reto Agrolinera',
+        title: 'Hackathon TalentUO 2025\u00a0\u00a0·\u00a0\u00a0Reto Agrolinera',
         paragraphs: [
           'Hackathon de dos días en la Universidad de Oviedo (9 y 10 de octubre de 2025) en el que equipos multidisciplinares de estudiantes trabajaron en retos reales de innovación propuestos por empresas y ligados a los Objetivos de Desarrollo Sostenible.',
           'Nuestro equipo abordó el reto de Agrolinera: un gemelo digital para la gestión de purines, para convertir un problema real de las ganaderías en algo que se puede monitorizar y planificar.',
