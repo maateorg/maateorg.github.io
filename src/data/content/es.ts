@@ -12,7 +12,7 @@ export const es: Content = {
   about: {
     title: 'Un poco sobre mí',
     lead: 'Estudio el doble grado de Matemáticas e Ingeniería Informática del Software (PCEO). Me gusta tener los dos lados: entender las matemáticas detrás de un modelo y saber programarlo de verdad.',
-    body: 'Desde enero de 2026 compagino mis estudios con un trabajo a media jornada, desarrollando soluciones de IA. Empecé de becario y a los pocos meses me hicieron contrato indefinido. De cara al futuro me gustaría acabar trabajando con datos científicos a gran escala, tipo física o genómica.',
+    body: 'Desde enero de 2026 compagino mis estudios con un trabajo a media jornada, desarrollando soluciones de IA: inicialmente un contrato en prácticas y posteriormente un contrato indefinido. De cara al futuro me gustaría acabar trabajando con datos científicos a gran escala, tipo física o genómica.',
     facts: [
       { value: '2', label: 'Grados en paralelo: Matemáticas e Ingeniería del Software' },
       { value: 'C1', label: 'Cambridge English' },
