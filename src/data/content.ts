@@ -204,6 +204,7 @@ const en: Content = {
         when: 'Apr 2025',
         title: 'Data Ethics and Handling for Data Science and AI',
         issuer: 'Platzi',
+        href: 'https://platzi.com/p/mateorama05/curso/3156-course/diploma/detalle/',
       },
       {
         when: 'Jan 2024',
@@ -352,6 +353,7 @@ const es: Content = {
         when: 'Abr. 2025',
         title: 'Ética y Manejo de Datos para Data Science e Inteligencia Artificial',
         issuer: 'Platzi',
+        href: 'https://platzi.com/p/mateorama05/curso/3156-course/diploma/detalle/',
       },
       {
         when: 'Ene. 2024',
