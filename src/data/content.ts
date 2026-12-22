@@ -176,7 +176,7 @@ const en: Content = {
     groups: [
       { title: 'Data & AI', items: ['Python', 'PostgreSQL · SQL', 'pandas', 'R', 'Power BI', 'scikit-learn', 'PyTorch'] },
       { title: 'Mathematics', items: ['Statistics and probability', 'Linear algebra', 'Numerical methods', 'Optimisation'] },
-      { title: 'Software', items: ['Java · Spring Boot', 'Dart', 'C · C++', 'Git and code review', 'Testing · JUnit · Mockito', 'Scrum', 'Docker'] },
+      { title: 'Software', items: ['Java · Spring Boot', 'Dart · Flutter', 'C · C++', 'Git and code review', 'Testing · JUnit · Mockito', 'Scrum', 'Docker'] },
     ],
   },
   certifications: {
@@ -201,7 +201,12 @@ const en: Content = {
         href: 'https://platzi.com/p/mateorama05/curso/11124-course/diploma/detalle/',
       },
       {
-        when: '2024',
+        when: 'Apr 2025',
+        title: 'Data Ethics and Handling for Data Science and AI',
+        issuer: 'Platzi',
+      },
+      {
+        when: 'Jan 2024',
         title: 'C1 Advanced',
         issuer: 'Cambridge English',
       },
@@ -319,7 +324,7 @@ const es: Content = {
     groups: [
       { title: 'Datos e IA', items: ['Python', 'PostgreSQL · SQL', 'pandas', 'R', 'Power BI', 'scikit-learn', 'PyTorch'] },
       { title: 'Matemáticas', items: ['Estadística y probabilidad', 'Álgebra lineal', 'Métodos numéricos', 'Optimización'] },
-      { title: 'Software', items: ['Java · Spring Boot', 'Dart', 'C · C++', 'Git y revisión de código', 'Pruebas · JUnit · Mockito', 'Scrum', 'Docker'] },
+      { title: 'Software', items: ['Java · Spring Boot', 'Dart · Flutter', 'C · C++', 'Git y revisión de código', 'Pruebas · JUnit · Mockito', 'Scrum', 'Docker'] },
     ],
   },
   certifications: {
@@ -344,7 +349,12 @@ const es: Content = {
         href: 'https://platzi.com/p/mateorama05/curso/11124-course/diploma/detalle/',
       },
       {
-        when: '2024',
+        when: 'Abr. 2025',
+        title: 'Ética y Manejo de Datos para Data Science e Inteligencia Artificial',
+        issuer: 'Platzi',
+      },
+      {
+        when: 'Ene. 2024',
         title: 'C1 Advanced',
         issuer: 'Cambridge English',
       },
