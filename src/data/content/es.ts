@@ -12,7 +12,7 @@ export const es: Content = {
   about: {
     title: 'Un poco sobre mí',
     lead: 'Estudio el doble grado de Matemáticas e Ingeniería Informática del Software (PCEO). Me gusta tener los dos lados: entender las matemáticas detrás de un modelo y saber programarlo de verdad.',
-    body: 'Desde enero de 2026 compagino mis estudios con un trabajo a media jornada, desarrollando soluciones de IA: inicialmente con un contrato en prácticas y posteriormente con un contrato indefinido. De cara al futuro me gustaría acabar trabajando con datos científicos a gran escala.',
+    body: 'Desde enero de 2026 compagino mis estudios con un trabajo a media jornada, desarrollando soluciones de IA: inicialmente con un contrato en prácticas y posteriormente con uno indefinido.',
     facts: [
       { value: '2', label: 'Grados en paralelo: Matemáticas e Ingeniería del Software' },
       { value: 'C1', label: 'Cambridge English' },
@@ -24,22 +24,22 @@ export const es: Content = {
     title: 'Experiencia',
     items: [
       {
-        when: 'Ene 2026 – actualidad',
+        when: 'Enero 2026 – actualidad',
         title: 'Desarrollador de software, IA y backend · AcuPet Health S.L.',
-        text: 'Desarrollo modelos de IA para los productos de la empresa y los servicios de backend alrededor de ellos, y gestiono una de nuestras máquinas virtuales — también usamos otros servicios contratados.',
+        text: 'Desarrollo modelos de IA para los productos de la empresa y los servicios de backend alrededor de ellos, y gestiono una de nuestras máquinas virtuales',
         tags: ['Python', 'PostgreSQL', 'Dart', 'Máquinas virtuales'],
       },
     ],
   },
   projects: {
     title: 'Proyectos destacados',
-    intro: 'En cada uno cuento el problema, qué hice y cómo salió.',
+    intro: 'En cada uno cuento el problema, qué hice y cómo se resolvió.',
     items: [
       {
         title: 'DXC AI Hackathon 2023\u00a0\u00a0·\u00a0\u00a01.er puesto',
         paragraphs: [
           'Hackathon de IA de un día en las oficinas de DXC Technology en Avilés, organizado con la Cátedra DXC de la Universidad de Oviedo el 7 de octubre de 2023. El reto: convertir una idea de IA en una solución para los servicios de Modern Workplace de DXC.',
-          'Nuestra solución ganadora: un modelo que detecta las quejas de clientes ocultas entre incidencias y peticiones de servicio, con una probabilidad de acierto superior al 99,5 %.',
+          'Nuestra solución ganadora: un modelo que detecta las quejas de clientes  entre incidencias y peticiones de servicio, con una probabilidad de acierto superior al 99,5 %.',
         ],
         tags: ['IA', 'Machine learning', 'Clasificación', '1.er premio'],
         links: [{ label: 'Sobre el evento', href: 'https://catedradxc.org/dxc-ai-hackathon-2023-%F0%9F%9A%80' }],
@@ -47,8 +47,8 @@ export const es: Content = {
       {
         title: 'Novex\u00a0\u00a0·\u00a0\u00a0Scrum en la práctica',
         paragraphs: [
-          'El objetivo de esta asignatura, Introducción al Proceso del Software, era el propio proceso: entregar software como un equipo Scrum real.',
-          'Cuatro personas, tres sprints. Cada sprint tuvo su planificación, un backlog priorizado de historias de usuario organizado con story mapping, una revisión con un incremento funcionando y una retrospectiva. Cada historia de usuario tenía su propia rama y solo llegaba a la rama principal mediante una pull request revisada por el equipo, con integración continua ejecutando todas las pruebas en cada push.',
+          'El objetivo de esta asignatura "Introducción al Proceso del Software", era el propio proceso: entregar software como un equipo Scrum real.',
+          'Cuatro personas, tres sprints. Cada sprint tuvo su planificación: un backlog de historias de usuario organizado con story mapping, una revisión con un incremento y una retrospectiva. Cada historia de usuario tenía su propia rama y solo llegaba a la rama principal mediante una pull request revisada por el equipo, con integración continua.',
           'Mi papel: desarrollador en los tres sprints. En el sprint I, la solicitud de permisos y vacaciones y la consulta de disponibilidad de los empleados; en los sprints II y III, instalaciones y reservas. Todo con una reunión presencial del equipo cada semana y una retrospectiva al final de cada sprint.',
           'El producto: una aplicación web para gestionar un club deportivo, con reservas, cursos, personal, mantenimiento, facturación y auditoría, hecha con Java y Spring Boot.',
         ],
@@ -80,7 +80,7 @@ export const es: Content = {
       {
         when: '2023 – actualidad',
         title: 'Doble grado en Matemáticas e Ingeniería Informática del Software (PCEO)',
-        text: 'Universidad de Oviedo. Actualmente en 4.º curso.',
+        text: 'Universidad de Oviedo. Actualmente en 4º curso.',
       },
       {
         when: '2022',
@@ -95,7 +95,7 @@ export const es: Content = {
       },
       {
         when: '2024',
-        title: 'Idiomas · Cambridge C1 Advanced',
+        title: 'Idiomas ·  Cambridge C1 Advanced',
         text: 'Español nativo. Inglés C1. Francés: 4 años como primera lengua extranjera en el instituto.',
       },
     ],
