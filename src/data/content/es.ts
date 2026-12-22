@@ -1,0 +1,150 @@
+import type { Content } from './types';
+
+export const es: Content = {
+  meta: {
+    title: 'Mateo Rama García · Datos e IA',
+    description:
+      'Mateo Rama García, estudiante de Matemáticas e Ingeniería Informática del Software en la Universidad de Oviedo, trabaja en análisis de datos e IA.',
+  },
+  nav: { about: 'Sobre mí', experience: 'Experiencia', projects: 'Proyectos', education: 'Formación', skills: 'Habilidades', certifications: 'Certificaciones', contact: 'Contacto' },
+  ui: { switchLang: 'View in English', light: 'Claro', dark: 'Oscuro', scroll: 'Desliza' },
+  hero: { name: 'Mateo Rama García', tagline: 'Matemáticas e Ingeniería del Software\u00a0\u00a0·\u00a0\u00a0Datos e IA' },
+  about: {
+    title: 'Un poco sobre mí',
+    lead: 'Estudio el doble grado de Matemáticas e Ingeniería Informática del Software (PCEO). Me gusta tener los dos lados: entender las matemáticas detrás de un modelo y saber programarlo de verdad.',
+    body: 'Desde enero de 2026 compagino mis estudios con un trabajo a media jornada, desarrollando soluciones de IA. Empecé de becario y a los pocos meses me hicieron contrato indefinido. De cara al futuro me gustaría acabar trabajando con datos científicos a gran escala, tipo física o genómica.',
+    facts: [
+      { value: '2', label: 'Grados en paralelo: Matemáticas e Ingeniería del Software' },
+      { value: 'C1', label: 'Cambridge English' },
+      { value: '1.º', label: 'DXC AI Hackathon 2023' },
+    ],
+    cta: { projects: 'Ver proyectos', cv: 'Descargar CV' },
+  },
+  experience: {
+    title: 'Experiencia',
+    items: [
+      {
+        when: 'Ene 2026 – actualidad',
+        title: 'Desarrollador de software, IA y backend · AcuPet Health S.L.',
+        text: 'Desarrollo modelos de IA para los productos de la empresa y los servicios de backend alrededor de ellos, y gestiono una de nuestras máquinas virtuales — también usamos otros servicios contratados.',
+        tags: ['Python', 'PostgreSQL', 'Dart', 'Máquinas virtuales'],
+      },
+    ],
+  },
+  projects: {
+    title: 'Proyectos destacados',
+    intro: 'En cada uno cuento el problema, qué hice y cómo salió.',
+    items: [
+      {
+        title: 'DXC AI Hackathon 2023\u00a0\u00a0·\u00a0\u00a01.er puesto',
+        paragraphs: [
+          'Hackathon de IA de un día en las oficinas de DXC Technology en Avilés, organizado con la Cátedra DXC de la Universidad de Oviedo el 7 de octubre de 2023. El reto: convertir una idea de IA en una solución para los servicios de Modern Workplace de DXC.',
+          'Nuestra solución ganadora: un modelo que detecta las quejas de clientes ocultas entre incidencias y peticiones de servicio, con una probabilidad de acierto superior al 99,5 %.',
+        ],
+        tags: ['IA', 'Machine learning', 'Clasificación', '1.er premio'],
+        links: [{ label: 'Sobre el evento', href: 'https://catedradxc.org/dxc-ai-hackathon-2023-%F0%9F%9A%80' }],
+      },
+      {
+        title: 'Novex\u00a0\u00a0·\u00a0\u00a0Scrum en la práctica',
+        paragraphs: [
+          'El objetivo de esta asignatura, Introducción al Proceso del Software, era el propio proceso: entregar software como un equipo Scrum real.',
+          'Cuatro personas, tres sprints. Cada sprint tuvo su planificación, un backlog priorizado de historias de usuario organizado con story mapping, una revisión con un incremento funcionando y una retrospectiva. Cada historia de usuario tenía su propia rama y solo llegaba a la rama principal mediante una pull request revisada por el equipo, con integración continua ejecutando todas las pruebas en cada push.',
+          'Mi papel: desarrollador en los tres sprints. En el sprint I, la solicitud de permisos y vacaciones y la consulta de disponibilidad de los empleados; en los sprints II y III, instalaciones y reservas. Todo con una reunión presencial del equipo cada semana y una retrospectiva al final de cada sprint.',
+          'El producto: una aplicación web para gestionar un club deportivo, con reservas, cursos, personal, mantenimiento, facturación y auditoría, hecha con Java y Spring Boot.',
+        ],
+        tags: ['Scrum', 'Sprints', 'Historias de usuario', 'Story mapping', 'Revisión de código', 'CI · GitHub Actions', 'Java · Spring Boot'],
+        links: [{ label: 'Repositorio del equipo', href: 'https://github.com/fersuarezz/Novex' }],
+      },
+      {
+        title: 'Hackathon TalentUO 2025\u00a0\u00a0·\u00a0\u00a0Reto Agrolinera',
+        paragraphs: [
+          'Hackathon de dos días en la Universidad de Oviedo (9 y 10 de octubre de 2025) en el que equipos multidisciplinares de estudiantes trabajaron en retos reales de innovación propuestos por empresas y ligados a los Objetivos de Desarrollo Sostenible.',
+          'Nuestro equipo abordó el reto de Agrolinera: un gemelo digital para la gestión de purines, para convertir un problema real de las ganaderías en algo que se puede monitorizar y planificar.',
+        ],
+        tags: ['Gemelo digital', 'Sostenibilidad', 'Agritech', 'Trabajo en equipo'],
+        links: [{ label: 'Sobre el evento', href: 'https://www.unioviedo.es/talentuo/mapaemprendimiento/hackathon-talentuo-2025/' }],
+      },
+    ],
+    note: '',
+    all: {
+      title: 'Todos los proyectos',
+      intro: 'Todos los repositorios públicos de mi GitHub, actualizados automáticamente cada vez que se genera la web.',
+      empty: 'Aún no tengo más repos públicos. Mientras tanto, aquí está mi GitHub.',
+      github: 'Ver perfil de GitHub',
+      site: 'Web',
+    },
+  },
+  education: {
+    title: 'Formación y premios',
+    items: [
+      {
+        when: '2023 – actualidad',
+        title: 'Doble grado en Matemáticas e Ingeniería Informática del Software (PCEO)',
+        text: 'Universidad de Oviedo. Actualmente en 4.º curso.',
+      },
+      {
+        when: '2022',
+        title: 'Ganador de la Incubadora de Sondeos y Experimentos (Asturias)',
+        text: 'Concurso regional de ciencia para estudiantes de secundaria. Representé al IES Nº 5 de Avilés con un proyecto sobre sesgos en la clasificación de imágenes por machine learning, usando distintas profesiones como caso de estudio.',
+      },
+      { when: '2023', title: 'Ganador del DXC AI Hackathon (Avilés)', text: 'Hackathon de IA de un día en DXC Technology con la Cátedra DXC de la Universidad de Oviedo. Primer puesto con un modelo que detecta quejas de clientes entre incidencias.' },
+      {
+        when: '2023',
+        title: 'Bachillerato con Matrícula de Honor',
+        text: 'Máxima distinción en el bachillerato.',
+      },
+      {
+        when: '2024',
+        title: 'Idiomas · Cambridge C1 Advanced',
+        text: 'Español nativo. Inglés C1. Francés: 4 años como primera lengua extranjera en el instituto.',
+      },
+    ],
+  },
+  skills: {
+    title: 'Habilidades',
+    groups: [
+      { title: 'Datos e IA', items: ['Python', 'PostgreSQL · SQL', 'pandas', 'R', 'Power BI', 'scikit-learn', 'PyTorch'] },
+      { title: 'Matemáticas', items: ['Estadística y probabilidad', 'Álgebra lineal', 'Métodos numéricos', 'Optimización'] },
+      { title: 'Software', items: ['Java · Spring Boot', 'Dart · Flutter', 'C · C++', 'Git y revisión de código', 'Pruebas · JUnit · Mockito', 'Scrum', 'Docker'] },
+    ],
+  },
+  certifications: {
+    title: 'Certificaciones',
+    items: [
+      {
+        when: '',
+        title: 'Microsoft Certified: Azure Data Fundamentals',
+        issuer: 'Microsoft · verificado en Credly',
+        href: 'https://www.credly.com/badges/a918d2bc-ff2f-4f7f-8823-1f6b9206b278',
+      },
+      {
+        when: 'Abr. 2025',
+        title: 'Fundamentos de Ingeniería de Datos',
+        issuer: 'Platzi',
+        href: 'https://platzi.com/p/mateorama05/curso/5514-course/diploma/detalle/',
+      },
+      {
+        when: 'Abr. 2025',
+        title: 'Visualización de Datos para BI',
+        issuer: 'Platzi',
+        href: 'https://platzi.com/p/mateorama05/curso/11124-course/diploma/detalle/',
+      },
+      {
+        when: 'Abr. 2025',
+        title: 'Ética y Manejo de Datos para Data Science e Inteligencia Artificial',
+        issuer: 'Platzi',
+        href: 'https://platzi.com/p/mateorama05/curso/3156-course/diploma/detalle/',
+      },
+      {
+        when: 'Ene. 2024',
+        title: 'C1 Advanced',
+        issuer: 'Cambridge English',
+      },
+    ],
+  },
+  contact: {
+    title: 'Hablemos',
+    text: 'Abierto a ofertas de trabajo en datos e IA.',
+    location: 'Asturias, España',
+  },
+};
