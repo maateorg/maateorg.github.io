@@ -51,6 +51,8 @@ export function initDialogs() {
   document.querySelectorAll<HTMLButtonElement>('[data-open]').forEach((button) => {
     const dialog = document.getElementById(button.dataset.open!) as HTMLDialogElement;
     const video = dialog.querySelector('video');
+    // The tours were recorded at a calm pace; default rate survives the lazy load of preload="none".
+    if (video) video.defaultPlaybackRate = video.playbackRate = 1.25;
     button.addEventListener('click', () => {
       dialog.showModal();
       if (video && !matchMedia('(prefers-reduced-motion: reduce)').matches) video.play().catch(() => {});
