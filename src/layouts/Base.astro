@@ -40,6 +40,8 @@ const alt = new URL(lang === 'en' ? '/es/' : '/', Astro.site);
         if (t) document.documentElement.dataset.theme = t;
       } catch {}
     </script>
+    <!-- Nothing is painted until the whole page, scroll position included, is in place. -->
+    <link rel="expect" href="#page-ready" blocking="render" />
   </head>
   <body>
     <slot />

@@ -8,8 +8,8 @@ const links = [
   ['experience', t.nav.experience],
   ['projects', t.nav.projects],
   ['education', t.nav.education],
-  ['skills', t.nav.skills],
   ['certifications', t.nav.certifications],
+  ['skills', t.nav.skills],
   ['contact', t.nav.contact],
 ] as const;
 const other = lang === 'en' ? '/es/' : '/';
@@ -36,6 +36,7 @@ const other = lang === 'en' ? '/es/' : '/';
       class="min-h-9 shrink-0 cursor-pointer border-2 border-current px-2.5 text-sm font-extrabold text-hero-ink group-data-[solid]:text-ink"
     ></button>
     <a
+      id="lang"
       href={other}
       hreflang={lang === 'en' ? 'es' : 'en'}
       aria-label={t.ui.switchLang}

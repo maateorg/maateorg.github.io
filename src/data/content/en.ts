@@ -7,7 +7,7 @@ export const en: Content = {
       'Mateo Rama García, Mathematics & Software Engineering student at the University of Oviedo working on data analysis and AI.',
   },
   nav: { about: 'About', experience: 'Experience', projects: 'Projects', education: 'Education', skills: 'Skills', certifications: 'Certifications', contact: 'Contact' },
-  ui: { switchLang: 'Ver en español', light: 'Light', dark: 'Dark', scroll: 'Scroll' },
+  ui: { switchLang: 'Ver en español', light: 'Light', dark: 'Dark', scroll: 'Scroll', more: 'Read more', close: 'Close' },
   hero: { name: 'Mateo Rama García', tagline: 'Mathematics & Software Engineering\u00a0\u00a0·\u00a0\u00a0Data and AI' },
   about: {
     title: 'A bit about me',
@@ -36,6 +36,20 @@ export const en: Content = {
     intro: "For each one: the problem, what I did about it, and how it turned out.",
     items: [
       {
+        title: 'MathTexpedia\u00a0\u00a0·\u00a0\u00a0Study notes and tools',
+        paragraphs: [
+          'A free website made by and for University of Oviedo students, with lecture notes, quizzes, interactive tools and articles on Mathematics and Computer Science.',
+          'I contribute by writing notes and building new features, such as interactive tools for different courses. We develop the code with the help of Claude Code.',
+        ],
+        tags: ['Next.js', 'React', 'TypeScript', 'LaTeX', 'Claude Code'],
+        links: [{ label: 'Visit the site', href: 'https://mathtexpedia.es/' }, { label: 'Repository', href: 'https://github.com/PabloGarPe/latexmathpedia' }],
+        video: {
+          src: '/media/mathtexpedia.mp4',
+          poster: '/media/mathtexpedia.jpg',
+          caption: 'A tour of the site (in Spanish): home page, tools, function grapher and step-by-step derivatives.',
+        },
+      },
+      {
         title: 'DXC AI Hackathon 2023\u00a0\u00a0·\u00a0\u00a01st place',
         paragraphs: [
           "One-day AI hackathon at DXC Technology's offices in Avilés, run with the University of Oviedo's DXC Chair on 7 October 2023. The challenge: turn an AI idea into a working solution for DXC's Modern Workplace services.",
@@ -54,6 +68,11 @@ export const en: Content = {
         ],
         tags: ['Scrum', 'Sprints', 'User stories', 'Story mapping', 'Code review', 'CI · GitHub Actions', 'Java · Spring Boot'],
         links: [{ label: 'Team repository', href: 'https://github.com/fersuarezz/Novex' }],
+        video: {
+          src: '/media/novex.mp4',
+          poster: '/media/novex.jpg',
+          caption: 'A tour of the app (in Spanish) with sample data: facility map, bookings, leave requests, staff availability and dashboard.',
+        },
       },
       {
         title: 'Hackathon TalentUO 2025\u00a0\u00a0·\u00a0\u00a0Agrolinera challenge',
@@ -103,9 +122,10 @@ export const en: Content = {
   skills: {
     title: 'Skills',
     groups: [
-      { title: 'Data & AI', items: ['Python', 'PostgreSQL · SQL', 'pandas', 'R', 'Power BI', 'scikit-learn', 'PyTorch'] },
+      { title: 'Proficient', items: ['Python', 'Java', 'SQL', 'PostgreSQL', 'Git/GitHub', 'Scrum'] },
+      { title: 'Intermediate', items: ['Dart', 'Flutter', 'Spring Boot', 'JUnit', 'Mockito', 'Maven', 'pandas', 'scikit-learn', 'R', 'C', 'C++', 'Docker', 'Linux', 'GitHub Actions'] },
+      { title: 'Basic knowledge', items: ['PyTorch', 'Power BI', 'Azure (Data Fundamentals)'] },
       { title: 'Mathematics', items: ['Statistics and probability', 'Linear algebra', 'Numerical methods', 'Optimisation'] },
-      { title: 'Software', items: ['Java · Spring Boot', 'Dart · Flutter', 'C · C++', 'Git and code review', 'Testing · JUnit · Mockito', 'Scrum', 'Docker'] },
     ],
   },
   certifications: {

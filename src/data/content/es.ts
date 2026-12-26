@@ -7,7 +7,7 @@ export const es: Content = {
       'Mateo Rama García, estudiante de Matemáticas e Ingeniería Informática del Software en la Universidad de Oviedo, trabaja en análisis de datos e IA.',
   },
   nav: { about: 'Sobre mí', experience: 'Experiencia', projects: 'Proyectos', education: 'Formación', skills: 'Habilidades', certifications: 'Certificaciones', contact: 'Contacto' },
-  ui: { switchLang: 'View in English', light: 'Claro', dark: 'Oscuro', scroll: 'Desliza' },
+  ui: { switchLang: 'View in English', light: 'Claro', dark: 'Oscuro', scroll: 'Desliza', more: 'Ver más', close: 'Cerrar' },
   hero: { name: 'Mateo Rama García', tagline: 'Matemáticas e Ingeniería del Software\u00a0\u00a0·\u00a0\u00a0Datos e IA' },
   about: {
     title: 'Un poco sobre mí',
@@ -36,6 +36,20 @@ export const es: Content = {
     intro: 'En cada uno cuento el problema, qué hice y cómo se resolvió.',
     items: [
       {
+        title: 'MathTexpedia\u00a0\u00a0·\u00a0\u00a0Apuntes y herramientas',
+        paragraphs: [
+          'Web gratuita, hecha por y para estudiantes de la Universidad de Oviedo, con apuntes, cuestionarios, herramientas interactivas y artículos de Matemáticas e Informática.',
+          'Colaboro escribiendo apuntes y desarrollando nuevas funcionalidades, como herramientas interactivas para distintas asignaturas. El código lo desarrollamos con ayuda de Claude Code.',
+        ],
+        tags: ['Next.js', 'React', 'TypeScript', 'LaTeX', 'Claude Code'],
+        links: [{ label: 'Visitar la web', href: 'https://mathtexpedia.es/' }, { label: 'Repositorio', href: 'https://github.com/PabloGarPe/latexmathpedia' }],
+        video: {
+          src: '/media/mathtexpedia.mp4',
+          poster: '/media/mathtexpedia.jpg',
+          caption: 'Recorrido por la web: portada, herramientas, gráfica de funciones y derivadas paso a paso.',
+        },
+      },
+      {
         title: 'DXC AI Hackathon 2023\u00a0\u00a0·\u00a0\u00a01.er puesto',
         paragraphs: [
           'Hackathon de IA de un día en las oficinas de DXC Technology en Avilés, organizado con la Cátedra DXC de la Universidad de Oviedo el 7 de octubre de 2023. El reto: convertir una idea de IA en una solución para los servicios de Modern Workplace de DXC.',
@@ -54,6 +68,11 @@ export const es: Content = {
         ],
         tags: ['Scrum', 'Sprints', 'Historias de usuario', 'Story mapping', 'Revisión de código', 'CI · GitHub Actions', 'Java · Spring Boot'],
         links: [{ label: 'Repositorio del equipo', href: 'https://github.com/fersuarezz/Novex' }],
+        video: {
+          src: '/media/novex.mp4',
+          poster: '/media/novex.jpg',
+          caption: 'Recorrido por la aplicación con datos de ejemplo: mapa, reservas, ausencias, disponibilidad del personal y panel de indicadores.',
+        },
       },
       {
         title: 'Hackathon TalentUO 2025\u00a0\u00a0·\u00a0\u00a0Reto Agrolinera',
@@ -103,9 +122,10 @@ export const es: Content = {
   skills: {
     title: 'Habilidades',
     groups: [
-      { title: 'Datos e IA', items: ['Python', 'PostgreSQL · SQL', 'pandas', 'R', 'Power BI', 'scikit-learn', 'PyTorch'] },
+      { title: 'Con soltura', items: ['Python', 'Java', 'SQL', 'PostgreSQL', 'Git/GitHub', 'Scrum'] },
+      { title: 'Nivel intermedio', items: ['Dart', 'Flutter', 'Spring Boot', 'JUnit', 'Mockito', 'Maven', 'pandas', 'scikit-learn', 'R', 'C', 'C++', 'Docker', 'Linux', 'GitHub Actions'] },
+      { title: 'Conocimientos básicos', items: ['PyTorch', 'Power BI', 'Azure (Data Fundamentals)'] },
       { title: 'Matemáticas', items: ['Estadística y probabilidad', 'Álgebra lineal', 'Métodos numéricos', 'Optimización'] },
-      { title: 'Software', items: ['Java · Spring Boot', 'Dart · Flutter', 'C · C++', 'Git y revisión de código', 'Pruebas · JUnit · Mockito', 'Scrum', 'Docker'] },
     ],
   },
   certifications: {
