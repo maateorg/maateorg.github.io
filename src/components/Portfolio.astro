@@ -23,15 +23,36 @@ const t = content[lang];
     <Timeline id="experience" title={t.experience.title} items={t.experience.items} />
     <Projects t={t} />
     <Timeline id="education" title={t.education.title} items={t.education.items} />
-    <Skills t={t} />
     <Certifications t={t} />
+    <Skills t={t} />
   </main>
   <Footer t={t} />
+  <!-- Inline and at the end of the body so it runs before the first paint: no flash of the top of the page. -->
+  <script is:inline>
+    (() => {
+      const saved = sessionStorage.getItem('lang-scroll');
+      if (!saved) return;
+      sessionStorage.removeItem('lang-scroll');
+      const [id, ratio] = JSON.parse(saved);
+      const target = document.getElementById(id);
+      if (!target) return;
+      const box = target.getBoundingClientRect();
+      scrollTo({ top: scrollY + box.top + ratio * box.height, behavior: 'instant' });
+      // What is already on screen appears as it was, without replaying the reveal animation.
+      document.querySelectorAll('.reveal').forEach((el) => {
+        if (el.getBoundingClientRect().top >= innerHeight) return;
+        el.style.transition = 'none';
+        el.classList.add('in');
+      });
+      document.getElementById('nav').toggleAttribute('data-solid', scrollY > document.getElementById('hero').clientHeight - 80);
+    })();
+  </script>
+  <div id="page-ready" hidden></div>
 </Base>
 
 <script>
   import { startNeuralNet } from '../scripts/neural-net';
-  import { initTheme, initScroll, initReveal } from '../scripts/ui';
+  import { initTheme, initScroll, initReveal, initDialogs, initLangSwitch } from '../scripts/ui';
 
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
   const theme = $<HTMLButtonElement>('theme');
@@ -39,4 +60,6 @@ const t = content[lang];
   startNeuralNet($<HTMLCanvasElement>('net'));
   initScroll($('nav'), $('hero'), $('intro'), $('net'));
   initReveal();
+  initDialogs();
+  initLangSwitch($<HTMLAnchorElement>('lang'));
 </script>

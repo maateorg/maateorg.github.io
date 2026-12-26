@@ -10,6 +10,7 @@ export interface Project {
   paragraphs: string[];
   tags: string[];
   links?: Link[];
+  video?: { src: string; poster: string; caption: string };
 }
 
 export interface TimelineItem {
@@ -34,7 +35,7 @@ export interface Certification {
 export interface Content {
   meta: { title: string; description: string };
   nav: { about: string; experience: string; projects: string; education: string; skills: string; certifications: string; contact: string };
-  ui: { switchLang: string; light: string; dark: string; scroll: string };
+  ui: { switchLang: string; light: string; dark: string; scroll: string; more: string; close: string };
   hero: { name: string; tagline: string };
   about: {
     title: string;
