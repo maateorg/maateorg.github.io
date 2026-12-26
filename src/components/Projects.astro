@@ -18,7 +18,7 @@ const repos = await getRepos(user);
         <h3 class="mb-3 text-xl leading-tight" set:html={rich(p.title)} />
         <p class="mb-4 line-clamp-4 text-base" set:html={rich(p.paragraphs[0])} />
         <div class="mb-5 flex flex-wrap gap-1.5">
-          {p.tags.map((tag) => <span class="tag">{tag}</span>)}
+          {p.tags.map((tag) => <span class="tag" set:html={rich(tag)} />)}
         </div>
         <button type="button" class="btn mt-auto cursor-pointer self-start" data-open={`project-${i}`} aria-haspopup="dialog">
           {t.ui.more}
@@ -44,7 +44,7 @@ const repos = await getRepos(user);
             )}
             {p.paragraphs.map((para) => <p class="mb-3 text-base" set:html={rich(para)} />)}
             <div class="mt-4 flex flex-wrap gap-1.5">
-              {p.tags.map((tag) => <span class="tag">{tag}</span>)}
+              {p.tags.map((tag) => <span class="tag" set:html={rich(tag)} />)}
             </div>
             {p.links && (
               <div class="mt-4 flex flex-wrap gap-4 text-[15px] font-semibold">

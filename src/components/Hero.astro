@@ -1,4 +1,5 @@
 ---
+import { rich } from '../lib/rich';
 import type { Content } from '../data/content';
 interface Props { t: Content }
 const { t } = Astro.props;
@@ -9,7 +10,7 @@ const { t } = Astro.props;
   <div class="pointer-events-none absolute inset-0 z-[1] bg-[radial-gradient(ellipse_50%_32%_at_center,color-mix(in_srgb,var(--c-deep)_88%,transparent),transparent)]"></div>
   <div id="intro" class="pointer-events-none relative z-[2] px-5">
     <h1 class="m-0 text-[clamp(44px,8vw,96px)] tracking-tight">{t.hero.name}</h1>
-    <p class="mx-auto mt-3 text-[clamp(16px,2vw,20px)] text-hero-soft">{t.hero.tagline}</p>
+    <p class="mx-auto mt-3 text-[clamp(16px,2vw,20px)] text-hero-soft" set:html={rich(t.hero.tagline)} />
   </div>
   <a href="#about" class="scroll-cue absolute bottom-7 left-1/2 z-[2] flex min-h-11 -translate-x-1/2 flex-col items-center gap-2 text-sm text-hero-soft no-underline">
     {t.ui.scroll}

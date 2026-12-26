@@ -85,6 +85,11 @@
     color: inherit;
     padding: 0 3px;
   }
+  /* Overpass draws "·" off centre, which looks like uneven spacing; this glyph is symmetric. */
+  .dot {
+    font-family: system-ui, sans-serif;
+    margin-inline: 0.1em;
+  }
   .btn {
     @apply inline-flex min-h-11 items-center border-2 border-ink px-5 font-extrabold text-ink no-underline transition-colors hover:border-accent hover:text-accent;
   }
