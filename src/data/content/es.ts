@@ -33,7 +33,7 @@ export const es: Content = {
   },
   projects: {
     title: 'Proyectos destacados',
-    intro: 'En cada uno cuento el problema, qué hice y cómo se resolvió.',
+    intro: 'En cada uno cuento el contexto y lo que hice.',
     items: [
       {
         title: 'MathTexpedia\u00a0\u00a0·\u00a0\u00a0Apuntes y herramientas',
@@ -61,7 +61,7 @@ export const es: Content = {
       {
         title: 'Novex\u00a0\u00a0·\u00a0\u00a0Scrum en la práctica',
         paragraphs: [
-          'El objetivo de esta asignatura "Introducción al Proceso del Software", era el propio proceso: entregar software como un equipo Scrum real.',
+          'El objetivo de esta asignatura "Ingeniería del Proceso del Software", era el propio proceso: entregar software como un equipo Scrum real.',
           'Cuatro personas, tres sprints. Cada sprint tuvo su planificación: un backlog de historias de usuario organizado con story mapping, una revisión con un incremento y una retrospectiva. Cada historia de usuario tenía su propia rama y solo llegaba a la rama principal mediante una pull request revisada por el equipo, con integración continua.',
           'Mi papel: desarrollador en los tres sprints. En el sprint I, la solicitud de permisos y vacaciones y la consulta de disponibilidad de los empleados; en los sprints II y III, instalaciones y reservas. Todo con una reunión presencial del equipo cada semana y una retrospectiva al final de cada sprint.',
           'El producto: una aplicación web para gestionar un club deportivo, con reservas, cursos, personal, mantenimiento, facturación y auditoría, hecha con Java y Spring Boot.',
@@ -79,6 +79,7 @@ export const es: Content = {
         paragraphs: [
           'Hackathon de dos días en la Universidad de Oviedo (9 y 10 de octubre de 2025) en el que equipos multidisciplinares de estudiantes trabajaron en retos reales de innovación propuestos por empresas y ligados a los Objetivos de Desarrollo Sostenible.',
           'Nuestro equipo abordó el reto de Agrolinera: un gemelo digital para la gestión de purines, para convertir un problema real de las ganaderías en algo que se puede monitorizar y planificar.',
+          'Fue un trabajo en equipo: participé en el diseño de la solución y en la parte de datos y modelado.',
         ],
         tags: ['Gemelo digital', 'Sostenibilidad', 'Agritech', 'Trabajo en equipo'],
         links: [{ label: 'Sobre el evento', href: 'https://www.unioviedo.es/talentuo/mapaemprendimiento/hackathon-talentuo-2025/' }],
@@ -88,7 +89,6 @@ export const es: Content = {
     all: {
       title: 'Todos los proyectos',
       intro: 'Todos los repositorios públicos de mi GitHub, actualizados automáticamente cada vez que se genera la web.',
-      empty: 'Aún no tengo más repos públicos. Mientras tanto, aquí está mi GitHub.',
       github: 'Ver perfil de GitHub',
       site: 'Web',
     },
@@ -122,8 +122,8 @@ export const es: Content = {
   skills: {
     title: 'Habilidades',
     groups: [
-      { title: 'Con soltura', items: ['Python', 'Java', 'SQL', 'PostgreSQL', 'Git/GitHub', 'Scrum'] },
-      { title: 'Nivel intermedio', items: ['Dart', 'Flutter', 'Spring Boot', 'JUnit', 'Mockito', 'Maven', 'pandas', 'scikit-learn', 'R', 'C', 'C++', 'Docker', 'Linux', 'GitHub Actions'] },
+      { title: 'Con soltura', items: ['Java', 'SQL', 'PostgreSQL', 'Git/GitHub', 'Scrum'] },
+      { title: 'Nivel intermedio', items: ['Python', 'Dart', 'Flutter', 'Spring Boot', 'JUnit', 'Mockito', 'Maven', 'pandas', 'scikit-learn', 'R', 'C', 'C++', 'Docker', 'Linux', 'GitHub Actions'] },
       { title: 'Conocimientos básicos', items: ['PyTorch', 'Power BI', 'Azure (Data Fundamentals)'] },
       { title: 'Matemáticas', items: ['Estadística y probabilidad', 'Álgebra lineal', 'Métodos numéricos', 'Optimización'] },
     ],
@@ -132,7 +132,7 @@ export const es: Content = {
     title: 'Certificaciones',
     items: [
       {
-        when: '',
+        when: 'Jul. 2026',
         title: 'Microsoft Certified: Azure Data Fundamentals',
         issuer: 'Microsoft · verificado en Credly',
         href: 'https://www.credly.com/badges/a918d2bc-ff2f-4f7f-8823-1f6b9206b278',
@@ -164,7 +164,7 @@ export const es: Content = {
   },
   contact: {
     title: 'Hablemos',
-    text: 'Abierto a ofertas de trabajo en datos e IA.',
-    location: 'Asturias, España',
+    text: 'Abierto a prácticas, investigación y ofertas de trabajo en datos e IA.',
+    location: 'Oviedo, Asturias, España',
   },
 };
