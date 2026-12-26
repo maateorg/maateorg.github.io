@@ -11,7 +11,7 @@ const { id, title, items } = Astro.props;
     <div class="reveal grid grid-cols-1 gap-1 border-t border-line py-6 first-of-type:border-t-0 md:grid-cols-[180px_minmax(0,1fr)] md:gap-6">
       <div class="text-[15px] font-semibold text-soft" set:html={rich(item.when)} />
       <div>
-        <h3 class="mb-2 text-xl leading-tight">{item.title}</h3>
+        <h3 class="mb-2 text-xl leading-tight" set:html={rich(item.title)} />
         <p class="max-w-[68ch]" set:html={rich(item.text)} />
         {item.tags && (
           <div class="mt-3 flex flex-wrap gap-1.5">
