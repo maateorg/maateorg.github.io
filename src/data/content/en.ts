@@ -33,7 +33,7 @@ export const en: Content = {
   },
   projects: {
     title: 'Selected projects',
-    intro: "For each one: the problem, what I did about it, and how it turned out.",
+    intro: "For each one: the context and what I did.",
     items: [
       {
         title: 'MathTexpedia\u00a0\u00a0·\u00a0\u00a0Study notes and tools',
@@ -61,7 +61,7 @@ export const en: Content = {
       {
         title: 'Novex\u00a0\u00a0·\u00a0\u00a0Scrum in practice',
         paragraphs: [
-          'The goal of this course, Introduction to the Software Process, was the process itself: delivering software as a real Scrum team.',
+          'The goal of this course, Software Process Engineering, was the process itself: delivering software as a real Scrum team.',
           'Four people, three sprints. Each sprint had planning, a prioritised backlog of user stories organised with story mapping, a review with a working increment and a retrospective. Every user story had its own branch and reached the main line only through a pull request reviewed by the team, with CI running the full test suite on each push.',
           'My role: developer across all three sprints. In sprint I, staff leave and holiday requests and the employee availability view; in sprints II and III, facilities and bookings. All with an in-person team meeting every week and a retrospective at the end of each sprint.',
           'The product: a web app to run a sports club, covering bookings, courses, staff, maintenance, billing and auditing, built with Java and Spring Boot.',
@@ -79,6 +79,7 @@ export const en: Content = {
         paragraphs: [
           'Two-day hackathon at the University of Oviedo (9–10 October 2025) where multidisciplinary student teams worked on real innovation challenges set by companies, linked to the Sustainable Development Goals.',
           "Our team took on Agrolinera's challenge: a digital twin for managing livestock slurry, turning a real headache for farmers into something you can actually monitor and plan around.",
+          'It was a team effort: I worked on the solution design and on the data and modelling.',
         ],
         tags: ['Digital twin', 'Sustainability', 'Agritech', 'Teamwork'],
         links: [{ label: 'About the event', href: 'https://www.unioviedo.es/talentuo/mapaemprendimiento/hackathon-talentuo-2025/' }],
@@ -88,7 +89,6 @@ export const en: Content = {
     all: {
       title: 'All projects',
       intro: 'Every public repository on my GitHub, updated automatically each time the site is built.',
-      empty: "Nothing else public yet — in the meantime, here's my GitHub.",
       github: 'View GitHub profile',
       site: 'Live',
     },
@@ -122,8 +122,8 @@ export const en: Content = {
   skills: {
     title: 'Skills',
     groups: [
-      { title: 'Proficient', items: ['Python', 'Java', 'SQL', 'PostgreSQL', 'Git/GitHub', 'Scrum'] },
-      { title: 'Intermediate', items: ['Dart', 'Flutter', 'Spring Boot', 'JUnit', 'Mockito', 'Maven', 'pandas', 'scikit-learn', 'R', 'C', 'C++', 'Docker', 'Linux', 'GitHub Actions'] },
+      { title: 'Proficient', items: ['Java', 'SQL', 'PostgreSQL', 'Git/GitHub', 'Scrum'] },
+      { title: 'Intermediate', items: ['Python', 'Dart', 'Flutter', 'Spring Boot', 'JUnit', 'Mockito', 'Maven', 'pandas', 'scikit-learn', 'R', 'C', 'C++', 'Docker', 'Linux', 'GitHub Actions'] },
       { title: 'Basic knowledge', items: ['PyTorch', 'Power BI', 'Azure (Data Fundamentals)'] },
       { title: 'Mathematics', items: ['Statistics and probability', 'Linear algebra', 'Numerical methods', 'Optimisation'] },
     ],
@@ -132,7 +132,7 @@ export const en: Content = {
     title: 'Certifications',
     items: [
       {
-        when: '',
+        when: 'Jul 2026',
         title: 'Microsoft Certified: Azure Data Fundamentals',
         issuer: 'Microsoft · verified on Credly',
         href: 'https://www.credly.com/badges/a918d2bc-ff2f-4f7f-8823-1f6b9206b278',
@@ -164,7 +164,7 @@ export const en: Content = {
   },
   contact: {
     title: "Let's talk",
-    text: 'Open to job offers in data and AI.',
-    location: 'Asturias, Spain',
+    text: 'Open to internships, research opportunities and job offers in data and AI.',
+    location: 'Oviedo, Asturias, Spain',
   },
 };

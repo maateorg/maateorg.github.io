@@ -50,7 +50,7 @@ export interface Content {
     intro: string;
     items: Project[];
     note: string;
-    all: { title: string; intro: string; empty: string; github: string; site: string };
+    all: { title: string; intro: string; github: string; site: string };
   };
   education: { title: string; items: TimelineItem[] };
   skills: { title: string; groups: SkillGroup[] };

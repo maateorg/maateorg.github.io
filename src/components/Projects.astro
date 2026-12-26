@@ -58,22 +58,25 @@ const repos = await getRepos(user);
   </div>
   {t.projects.note && <p class="reveal mt-4 text-sm text-soft">{t.projects.note}</p>}
 
-  <h3 class="reveal mt-16 mb-2 text-2xl">{t.projects.all.title}</h3>
-  <p class="reveal mb-6 max-w-[68ch] text-soft">{repos.length ? t.projects.all.intro : t.projects.all.empty}</p>
+  {/* Hidden while there are no public repositories to list. */}
   {repos.length > 0 && (
-    <ul class="mb-6 grid list-none grid-cols-[repeat(auto-fit,minmax(min(100%,280px),1fr))] gap-px border border-line bg-line p-0">
-      {repos.map((r) => (
-        <li class="reveal flex flex-col bg-bg p-5">
-          <a href={r.url} class="font-extrabold no-underline hover:underline">{r.name}</a>
-          {r.description && <p class="mt-1 mb-3 text-[15px] text-soft">{r.description}</p>}
-          <div class="mt-auto flex flex-wrap items-center gap-3 text-[13px] text-soft">
-            {r.language && <span>{r.language}</span>}
-            {r.stars > 0 && <span>★ {r.stars}</span>}
-            {r.homepage && <a href={r.homepage}>{t.projects.all.site}</a>}
-          </div>
-        </li>
-      ))}
-    </ul>
+    <>
+      <h3 class="reveal mt-16 mb-2 text-2xl">{t.projects.all.title}</h3>
+      <p class="reveal mb-6 max-w-[68ch] text-soft">{t.projects.all.intro}</p>
+        <ul class="mb-6 grid list-none grid-cols-[repeat(auto-fit,minmax(min(100%,280px),1fr))] gap-px border border-line bg-line p-0">
+          {repos.map((r) => (
+            <li class="reveal flex flex-col bg-bg p-5">
+              <a href={r.url} class="font-extrabold no-underline hover:underline">{r.name}</a>
+              {r.description && <p class="mt-1 mb-3 text-[15px] text-soft">{r.description}</p>}
+              <div class="mt-auto flex flex-wrap items-center gap-3 text-[13px] text-soft">
+                {r.language && <span>{r.language}</span>}
+                {r.stars > 0 && <span>★ {r.stars}</span>}
+                {r.homepage && <a href={r.homepage}>{t.projects.all.site}</a>}
+              </div>
+            </li>
+          ))}
+        </ul>
+      <a class="btn reveal" href={profile.github}>{t.projects.all.github}</a>
+    </>
   )}
-  <a class="btn reveal" href={profile.github}>{t.projects.all.github}</a>
 </Section>
