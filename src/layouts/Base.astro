@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import type { Lang } from '../data/content';
 import { content } from '../data/content';
+import { profile } from '../data/content/profile';
 
 interface Props {
   lang: Lang;
@@ -10,6 +11,21 @@ const { lang } = Astro.props;
 const t = content[lang];
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const alt = new URL(lang === 'en' ? '/es/' : '/', Astro.site);
+
+// Tells search engines that this site is about a person and which other profiles are theirs.
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  mainEntity: {
+    '@type': 'Person',
+    name: profile.name,
+    alternateName: ['Mateo Rama', 'maateorg'],
+    url: Astro.site?.href,
+    description: t.meta.description,
+    alumniOf: 'Universidad de Oviedo',
+    sameAs: [profile.github, profile.linkedin],
+  },
+};
 ---
 
 <!doctype html>
@@ -20,7 +36,10 @@ const alt = new URL(lang === 'en' ? '/es/' : '/', Astro.site);
     <title>{t.meta.title}</title>
     <meta name="description" content={t.meta.description} />
     <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang={lang} href={canonical} />
     <link rel="alternate" hreflang={lang === 'en' ? 'es' : 'en'} href={alt} />
+    <link rel="alternate" hreflang="x-default" href={new URL('/', Astro.site)} />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(person)} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:title" content={t.meta.title} />
     <meta property="og:description" content={t.meta.description} />

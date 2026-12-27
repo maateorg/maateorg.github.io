@@ -2,7 +2,7 @@ import type { Content } from './types';
 
 export const en: Content = {
   meta: {
-    title: 'Mateo Rama García · Data & AI',
+    title: 'Mateo Rama García · Portfolio · Data & AI',
     description:
       'Mateo Rama García, Mathematics & Software Engineering student at the University of Oviedo working on data analysis and AI.',
   },
