@@ -2,7 +2,7 @@ import type { Content } from './types';
 
 export const es: Content = {
   meta: {
-    title: 'Mateo Rama García · Portfolio · Datos e IA',
+    title: 'Mateo Rama García · Datos e IA',
     description:
       'Mateo Rama García, estudiante de Matemáticas e Ingeniería Informática del Software en la Universidad de Oviedo, trabaja en análisis de datos e IA.',
   },

@@ -12,6 +12,15 @@ const t = content[lang];
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const alt = new URL(lang === 'en' ? '/es/' : '/', Astro.site);
 
+// The name Google shows above the result, instead of "GitHub".
+const site = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: profile.name,
+  alternateName: 'Mateo Rama',
+  url: Astro.site?.href,
+};
+
 // Tells search engines that this site is about a person and which other profiles are theirs.
 const person = {
   '@context': 'https://schema.org',
@@ -40,7 +49,12 @@ const person = {
     <link rel="alternate" hreflang={lang === 'en' ? 'es' : 'en'} href={alt} />
     <link rel="alternate" hreflang="x-default" href={new URL('/', Astro.site)} />
     <script is:inline type="application/ld+json" set:html={JSON.stringify(person)} />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:site_name" content={profile.name} />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(site)} />
     <meta property="og:title" content={t.meta.title} />
     <meta property="og:description" content={t.meta.description} />
     <meta property="og:type" content="website" />
