@@ -57,6 +57,12 @@ export const es: Content = {
         ],
         tags: ['Python', 'Anki', 'Qt', 'SQL', 'GitHub Actions'],
         links: [{ label: 'Repositorio', href: 'https://github.com/maateorg/anki-study-panel' }, { label: 'Descargar', href: 'https://github.com/maateorg/anki-study-panel/releases/latest' }],
+        images: [
+          { src: '/media/anki-main.png', caption: 'Pantalla principal: cuentas atrás, actividad y avance por temas.', width: 1000, height: 1420 },
+          { src: '/media/anki-deck.png', caption: 'Pantalla de un mazo', width: 1000, height: 1420 },
+          { src: '/media/anki-settings.png', caption: 'Personalización', width: 420, height: 435 },
+          { src: '/media/anki-share.png', caption: 'Tarjeta para compartir', width: 742, height: 475 },
+        ],
       },
       {
         title: 'DXC AI Hackathon 2023\u00a0\u00a0·\u00a0\u00a01.er puesto',

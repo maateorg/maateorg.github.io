@@ -11,6 +11,7 @@ export interface Project {
   tags: string[];
   links?: Link[];
   video?: { src: string; poster: string; caption: string };
+  images?: { src: string; caption: string; width: number; height: number }[];
 }
 
 export interface TimelineItem {
