@@ -50,6 +50,15 @@ export const es: Content = {
         },
       },
       {
+        title: 'Study Panel\u00a0\u00a0·\u00a0\u00a0Complemento para Anki',
+        paragraphs: [
+          'Complemento de código abierto para Anki orientado a exámenes: cuenta atrás con objetivo diario de tarjetas, métricas, puntos débiles y Pomodoro, en cinco idiomas.',
+          'Tiene tests e integración continua, y una versión publicada para instalar.',
+        ],
+        tags: ['Python', 'Anki', 'Qt', 'SQL', 'GitHub Actions'],
+        links: [{ label: 'Repositorio', href: 'https://github.com/maateorg/anki-study-panel' }, { label: 'Descargar', href: 'https://github.com/maateorg/anki-study-panel/releases/latest' }],
+      },
+      {
         title: 'DXC AI Hackathon 2023\u00a0\u00a0·\u00a0\u00a01.er puesto',
         paragraphs: [
           'Hackathon de IA de un día en las oficinas de DXC Technology en Avilés, organizado con la Cátedra DXC de la Universidad de Oviedo el 7 de octubre de 2023. El reto: convertir una idea de IA en una solución para los servicios de Modern Workplace de DXC.',
