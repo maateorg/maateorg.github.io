@@ -52,16 +52,16 @@ export const es: Content = {
       {
         title: 'Study Panel\u00a0\u00a0·\u00a0\u00a0Complemento para Anki',
         paragraphs: [
-          'Complemento de código abierto para Anki orientado a exámenes: cuenta atrás con objetivo diario de tarjetas, métricas, puntos débiles y Pomodoro, en cinco idiomas.',
+          'Complemento de código abierto para Anki orientado a exámenes: objetivo diario de tarjetas, predicción de cuánto recordarás el día del examen (FSRS), carga de repasos, puntos débiles y Pomodoro, en cinco idiomas.',
           'Tiene tests e integración continua, y una versión publicada para instalar.',
         ],
         tags: ['Python', 'Anki', 'Qt', 'SQL', 'GitHub Actions'],
         links: [{ label: 'Repositorio', href: 'https://github.com/maateorg/anki-study-panel' }, { label: 'Descargar', href: 'https://github.com/maateorg/anki-study-panel/releases/latest' }],
         images: [
-          { src: '/media/anki-main.png', caption: 'Pantalla principal: cuentas atrás, actividad y avance por temas.', width: 1000, height: 1420 },
-          { src: '/media/anki-deck.png', caption: 'Pantalla de un mazo', width: 1000, height: 1420 },
-          { src: '/media/anki-settings.png', caption: 'Personalización', width: 420, height: 435 },
-          { src: '/media/anki-share.png', caption: 'Tarjeta para compartir', width: 742, height: 475 },
+          { src: '/media/anki-main.png', caption: 'Pantalla principal: lo que toca hoy en cada examen.', width: 1000, height: 1420 },
+          { src: '/media/anki-exam.png', caption: 'Detalle de un examen', width: 840, height: 448 },
+          { src: '/media/anki-stats.png', caption: 'Estadísticas', width: 840, height: 942 },
+          { src: '/media/anki-deck.png', caption: 'Detalle de un mazo', width: 840, height: 1161 },
         ],
       },
       {

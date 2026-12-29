@@ -47,7 +47,7 @@ const repos = await getRepos(user);
                 {p.images.map((img, n) => (
                   <figure class={n === 0 ? 'col-span-3' : ''}>
                     <a href={img.src} target="_blank" rel="noopener" class="block border border-line bg-deep hover:border-accent">
-                      <img class={`w-full object-cover object-top ${n === 0 ? 'aspect-video' : 'aspect-[4/3]'}`} src={img.src} alt={img.caption} width={img.width} height={img.height} loading="lazy" />
+                      <img class={`w-full object-top ${n === 0 ? 'aspect-video object-cover' : 'aspect-[4/3] object-contain'}`} src={img.src} alt={img.caption} width={img.width} height={img.height} loading="lazy" />
                     </a>
                     <figcaption class="mt-1.5 text-sm text-soft">{img.caption}</figcaption>
                   </figure>
