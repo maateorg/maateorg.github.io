@@ -102,7 +102,7 @@ export const en: Content = {
         text: 'University of Oviedo. Currently in 4th year.',
       },
       {
-        when: '2026 – present',
+        when: 'Sep 2026 – present',
         title: 'Student representative',
         text: 'Student Delegation (School of Computer Engineering) and Student Council of the Faculty of Sciences. Member of the teaching committees for the PCEO, the Software Engineering degree and the Faculty of Sciences.',
       },

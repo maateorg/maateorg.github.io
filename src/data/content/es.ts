@@ -102,7 +102,7 @@ export const es: Content = {
         text: 'Universidad de Oviedo. Actualmente en 4º curso.',
       },
       {
-        when: '2026 – actualidad',
+        when: 'Sept. 2026 – actualidad',
         title: 'Representante de estudiantes',
         text: 'Delegación de Estudiantes (Escuela de Ingeniería Informática) y Consejo de Estudiantes de la Facultad de Ciencias. Miembro de las comisiones de docencia del PCEO, del Grado en Ingeniería Informática y de la Facultad de Ciencias.',
       },
