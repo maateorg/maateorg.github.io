@@ -102,6 +102,11 @@ export const en: Content = {
         text: 'University of Oviedo. Currently in 4th year.',
       },
       {
+        when: '2026 – present',
+        title: 'Student representative',
+        text: 'Student Delegation (School of Computer Engineering) and Student Council of the Faculty of Sciences. Member of the teaching committees for the PCEO, the Software Engineering degree and the Faculty of Sciences.',
+      },
+      {
         when: '2022',
         title: 'Winner, Survey and Experiment Incubator (Asturias)',
         text: 'A regional school science-fair contest. I represented IES Nº 5 de Avilés with a project on bias in machine-learning image classification, using different professions as the case study.',

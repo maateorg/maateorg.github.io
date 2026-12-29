@@ -102,6 +102,11 @@ export const es: Content = {
         text: 'Universidad de Oviedo. Actualmente en 4º curso.',
       },
       {
+        when: '2026 – actualidad',
+        title: 'Representante de estudiantes',
+        text: 'Delegación de Estudiantes (Escuela de Ingeniería Informática) y Consejo de Estudiantes de la Facultad de Ciencias. Miembro de las comisiones de docencia del PCEO, del Grado en Ingeniería Informática y de la Facultad de Ciencias.',
+      },
+      {
         when: '2022',
         title: 'Ganador de la Incubadora de Sondeos y Experimentos (Asturias)',
         text: 'Concurso regional de ciencia para estudiantes de secundaria. Representé al IES Nº 5 de Avilés con un proyecto sobre sesgos en la clasificación de imágenes por machine learning, usando distintas profesiones como caso de estudio.',
