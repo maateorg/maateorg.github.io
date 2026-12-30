@@ -7,7 +7,9 @@ import Section from './Section.astro';
 interface Props { t: Content }
 const { t } = Astro.props;
 const user = new URL(profile.github).pathname.slice(1);
-const repos = await getRepos(user);
+// Repositories already featured in a card above are not listed again.
+const featured = new Set(t.projects.items.flatMap((p) => p.links.map((l) => l.href)));
+const repos = (await getRepos(user)).filter((r) => !featured.has(r.url));
 ---
 
 <Section id="projects" title={t.projects.title}>
