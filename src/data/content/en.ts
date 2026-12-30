@@ -52,16 +52,16 @@ export const en: Content = {
       {
         title: 'Study Panel\u00a0\u00a0·\u00a0\u00a0Anki add-on',
         paragraphs: [
-          'Open-source Anki add-on for exam preparation: a daily card goal, a forecast of how much you will remember on exam day (FSRS), review load, weak spots and a Pomodoro timer, in five languages.',
+          'Open-source Anki add-on for exam preparation: a daily card goal, a forecast of how much you will remember on exam day (FSRS), a simulated review load (Monte Carlo), progress for each deck, weak spots and a Pomodoro timer, in five languages.',
           'It has tests and continuous integration, and a published release to install.',
         ],
         tags: ['Python', 'Anki', 'Qt', 'SQL', 'GitHub Actions'],
         links: [{ label: 'Repository', href: 'https://github.com/maateorg/anki-study-panel' }, { label: 'Download', href: 'https://github.com/maateorg/anki-study-panel/releases/latest' }],
         images: [
           { src: '/media/anki-main.png', caption: 'Main screen: what each exam needs today.', width: 1000, height: 1420 },
-          { src: '/media/anki-exam.png', caption: 'Exam details', width: 840, height: 448 },
+          { src: '/media/anki-exam.png', caption: 'Exam details', width: 840, height: 256 },
           { src: '/media/anki-stats.png', caption: 'Statistics', width: 840, height: 942 },
-          { src: '/media/anki-deck.png', caption: 'Deck details', width: 840, height: 1161 },
+          { src: '/media/anki-deck.png', caption: 'Deck details', width: 840, height: 710 },
         ],
       },
       {
